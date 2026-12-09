@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <title>food container illustration</title>
+  <ellipse cx="80" cy="102" rx="36" ry="4" fill="#e0dace"/>
+  <g transform="translate(23 2) scale(1.14)" fill="#c5d2bc" stroke="#385344" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M18 45q31-15 64 0v6l-6 2-4 22q-23 11-44 0l-5-22-5-2z M21 48q31 12 58-1"/>
+  </g>
+</svg>

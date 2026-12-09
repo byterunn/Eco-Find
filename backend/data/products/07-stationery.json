@@ -1,0 +1,465 @@
+{
+  "products": [
+    {
+      "id": "rescript-eco-notepads-10",
+      "name": "Eco-Friendly Notepads, Pack of 10 (A5)",
+      "brand": "Rescript",
+      "category": "stationery",
+      "product_type": "recycled paper notepad",
+      "swap_group": "notebook",
+      "description": "Ten A5 notepads of 60 pages each, made from 100% recycled, chlorine-free paper with kraft covers. The seller states the paper is FSC certified.",
+      "price_inr": 349,
+      "mrp_inr": null,
+      "price_note": "Listed price for the pack of 10.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.rescript.in/products/eco-friendly-notepads-1",
+      "retailer": "Rescript official store",
+      "image_url": null,
+      "materials": [
+        [
+          "pages",
+          "100% recycled paper",
+          "verified"
+        ],
+        [
+          "cover",
+          "kraft paper",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Pack": "10 notepads",
+        "Size": "A5 (148 x 210 mm)",
+        "Pages": "60 per notepad",
+        "Paper": "70 GSM recycled"
+      },
+      "packaging": {
+        "text": "Not described beyond the pack itself.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "FSC certified paper",
+          "kind": "third_party_product",
+          "scope": "paper",
+          "note": "FSC certification is stated on the product page."
+        }
+      ],
+      "claims": [
+        "100% recycled paper",
+        "No chlorine bleach"
+      ],
+      "attrs": {
+        "material_key": "recycled_paper",
+        "contains_plastic": false,
+        "reuse_class": "consumable",
+        "eol": "recyclable_paper",
+        "eol_basis": "material",
+        "packaging_class": "paper_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "office",
+        "college",
+        "school",
+        "study",
+        "gifting"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rescript.in/products/eco-friendly-notepads-1",
+          "label": "Rescript product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "rescript-eco-journal-kit",
+      "name": "Eco-Friendly Journal Kit (journal + pens + pencils)",
+      "brand": "Rescript",
+      "category": "stationery",
+      "product_type": "recycled paper journal",
+      "swap_group": "notebook",
+      "description": "A journal in ruled, unruled, dotted, square-grid or 4-in-1 layouts, made from 100% recycled paper, sold with five pens and ten pencils.",
+      "price_inr": 549,
+      "mrp_inr": null,
+      "price_note": "Listed price for the kit.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.rescript.in/products/eco-friendly-journal-kit",
+      "retailer": "Rescript official store",
+      "image_url": null,
+      "materials": [
+        [
+          "journal pages",
+          "100% recycled paper",
+          "verified"
+        ],
+        [
+          "cover",
+          "paper",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Contents": "1 journal, 5 pens, 10 pencils",
+        "Layouts": "Ruled / unruled / dotted / square / 4-in-1"
+      },
+      "packaging": {
+        "text": "Not described beyond the kit itself.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "FSC certified paper",
+          "kind": "third_party_product",
+          "scope": "paper",
+          "note": "FSC certification is stated on the product page."
+        }
+      ],
+      "claims": [
+        "100% recycled paper",
+        "No chlorine bleach"
+      ],
+      "attrs": {
+        "material_key": "recycled_paper",
+        "contains_plastic": false,
+        "reuse_class": "consumable",
+        "eol": "recyclable_paper",
+        "eol_basis": "material",
+        "packaging_class": "paper_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "office",
+        "college",
+        "gifting",
+        "journaling",
+        "study"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rescript.in/products/eco-friendly-journal-kit",
+          "label": "Rescript product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "rescript-eco-pencils-10",
+      "name": "Eco-Friendly Pencils, Pack of 10 (recycled newspaper)",
+      "brand": "Rescript",
+      "category": "stationery",
+      "product_type": "recycled paper pencil",
+      "swap_group": "pencil",
+      "description": "2B pencils made from recycled newspaper instead of wood, sold in a pack of ten. Pencils are sharpened with any regular sharpener.",
+      "price_inr": 99,
+      "mrp_inr": null,
+      "price_note": "Listed price for the pack of 10.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.rescript.in/products/pencil",
+      "retailer": "Rescript official store",
+      "image_url": null,
+      "materials": [
+        [
+          "barrel",
+          "recycled newspaper",
+          "verified"
+        ],
+        [
+          "core",
+          "graphite",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Pack": "10 pencils",
+        "Grade": "2B"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "FSC certified paper",
+          "kind": "third_party_product",
+          "scope": "paper",
+          "note": "FSC certification is stated for the brand's paper."
+        }
+      ],
+      "claims": [
+        "Made from recycled newspaper",
+        "No wood used"
+      ],
+      "attrs": {
+        "material_key": "recycled_paper",
+        "contains_plastic": false,
+        "reuse_class": "consumable",
+        "eol": "recyclable_paper",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "school",
+        "college",
+        "office",
+        "budget",
+        "study"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rescript.in/products/pencil",
+          "label": "Rescript product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "scrapshala-plantable-pencils-10",
+      "name": "Plantable Pencil Pack, Set of 10 (with cotton pouch)",
+      "brand": "Scrapshala",
+      "category": "stationery",
+      "product_type": "plantable paper pencil",
+      "swap_group": "pencil",
+      "description": "Ten pencils made from upcycled old newspaper, each with a seed capsule at the end that can be planted once the pencil is too short to use. Supplied in a reusable cotton pouch.",
+      "price_inr": 225,
+      "mrp_inr": 295,
+      "price_note": "Listed sale price for the set of 10.",
+      "availability": "in_stock",
+      "purchase_url": "https://scrapshala.com/products/plantable-pencil-pack-set-of-10-seed-pencils-in-cotton-pouch-upcycled-newspaper-scrapshala",
+      "retailer": "Scrapshala official store",
+      "image_url": null,
+      "materials": [
+        [
+          "barrel",
+          "upcycled newspaper",
+          "verified"
+        ],
+        [
+          "seed end",
+          "seed capsule",
+          "verified"
+        ],
+        [
+          "pouch",
+          "cotton",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Pack": "10 pencils",
+        "Pouch": "Reusable cotton drawstring pouch"
+      },
+      "packaging": {
+        "text": "Supplied in a reusable cotton pouch.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "Plantable seed end",
+        "Upcycled newspaper"
+      ],
+      "attrs": {
+        "material_key": "recycled_paper",
+        "contains_plastic": false,
+        "reuse_class": "consumable",
+        "eol": "recyclable_paper",
+        "eol_basis": "material",
+        "packaging_class": "paper_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "school",
+        "gifting",
+        "kids",
+        "study",
+        "office"
+      ],
+      "sources": [
+        {
+          "url": "https://scrapshala.com/products/plantable-pencil-pack-set-of-10-seed-pencils-in-cotton-pouch-upcycled-newspaper-scrapshala",
+          "label": "Scrapshala product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "onearth-paper-pencil-10",
+      "name": "Paper Pencil (Plantable Seed), Pack of 10",
+      "brand": "ONEarth",
+      "category": "stationery",
+      "product_type": "plantable paper pencil",
+      "swap_group": "pencil",
+      "description": "Ten pencils made from recycled waste paper with assorted seeds (brinjal, basil, marigold, mogra) fixed to one end. Packed in a recycled kraft paper tube.",
+      "price_inr": 219,
+      "mrp_inr": 259,
+      "price_note": "Listed price for the pack of 10.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.myonearth.com/products/paper-pencil-plantable-seed-pack-of-10",
+      "retailer": "ONEarth official store",
+      "image_url": null,
+      "materials": [
+        [
+          "barrel",
+          "recycled paper",
+          "verified"
+        ],
+        [
+          "seed end",
+          "assorted seeds",
+          "verified"
+        ],
+        [
+          "packaging tube",
+          "recycled kraft paper",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Pack": "10 pencils",
+        "Seeds": "Brinjal, basil, marigold, mogra"
+      },
+      "packaging": {
+        "text": "Recycled kraft paper tube, as stated on the product page.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "No tree is cut in making these pencils",
+        "Plantable seed end"
+      ],
+      "attrs": {
+        "material_key": "recycled_paper",
+        "contains_plastic": false,
+        "reuse_class": "consumable",
+        "eol": "recyclable_paper",
+        "eol_basis": "material",
+        "packaging_class": "paper_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "school",
+        "kids",
+        "gifting",
+        "study"
+      ],
+      "sources": [
+        {
+          "url": "https://www.myonearth.com/products/paper-pencil-plantable-seed-pack-of-10",
+          "label": "ONEarth product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/onearth-paper-pencil-10.jpg"
+    },
+    {
+      "id": "recycle-green-paper-pencils",
+      "name": "Write Green Recycled Paper Pencils (plantable, pack of 5)",
+      "brand": "Recycle.Green",
+      "category": "stationery",
+      "product_type": "plantable paper pencil",
+      "swap_group": "pencil",
+      "description": "Pencils made from recycled white paper with a seed capsule at the end, sold in packs of five or ten. Plain (seedless) packs are also available.",
+      "price_inr": 80,
+      "mrp_inr": null,
+      "price_note": "Listed price for the plantable pack of 5.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.recycle.green/products/copy-of-write-green-plantable-recycled-news-paper-pencils",
+      "retailer": "Recycle.Green official store",
+      "image_url": null,
+      "materials": [
+        [
+          "barrel",
+          "recycled white paper",
+          "verified"
+        ],
+        [
+          "seed end",
+          "seed capsule",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Pack": "5 plantable pencils",
+        "Length": "7 inch",
+        "Diameter": "6 mm"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Made from recycled paper",
+        "Plantable"
+      ],
+      "attrs": {
+        "material_key": "recycled_paper",
+        "contains_plastic": false,
+        "reuse_class": "consumable",
+        "eol": "recyclable_paper",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "school",
+        "kids",
+        "budget",
+        "gifting"
+      ],
+      "sources": [
+        {
+          "url": "https://www.recycle.green/products/copy-of-write-green-plantable-recycled-news-paper-pencils",
+          "label": "Recycle.Green product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/recycle-green-paper-pencils.png"
+    },
+    {
+      "id": "linc-pentonic-black-pen",
+      "name": "Pentonic Ball Pen – Black",
+      "brand": "Linc",
+      "category": "stationery",
+      "product_type": "refillable ballpoint pen",
+      "swap_group": "pen",
+      "description": "A single black ballpoint pen with a 0.7 mm tip. The retailer lists the pen as refillable.",
+      "price_inr": 10,
+      "price_note": "Price for one pen.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.etailcart.in/products/linc-pentonic-ball-pen-black-SKU-1321",
+      "retailer": "Etailcart",
+      "materials": [],
+      "specs": {
+        "Quantity": "1 pen",
+        "Tip": "0.7 mm"
+      },
+      "packaging": {
+        "status": "unknown",
+        "text": "Not stated."
+      },
+      "certifications": [],
+      "attrs": {
+        "reuse_class": "refill_system",
+        "contains_plastic": "unknown"
+      },
+      "sources": [
+        {
+          "url": "https://www.etailcart.in/products/linc-pentonic-ball-pen-black-SKU-1321",
+          "label": "Etailcart product listing",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "verification": "page",
+      "verified_on": "2026-12-09",
+      "tags": [
+        "office",
+        "college",
+        "school"
+      ],
+      "image": "images/linc-pentonic-black-pen.webp"
+    }
+  ]
+}

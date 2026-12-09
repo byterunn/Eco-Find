@@ -1,0 +1,513 @@
+{
+  "products": [
+    {
+      "id": "borosil-hot-n-fresh-lunchbox-3",
+      "name": "Hot n Fresh Vacuum Insulated Stainless Steel Lunch Box, 3 Containers",
+      "brand": "Borosil",
+      "category": "food_storage",
+      "product_type": "insulated stainless steel lunch box",
+      "swap_group": "lunch_box",
+      "description": "A three-container vacuum-insulated stainless steel lunch box (420 ml x 2 plus 350 ml) for carrying hot meals to work or college.",
+      "price_inr": 3036,
+      "mrp_inr": 3795,
+      "price_note": "Listed price for the set of 3.",
+      "availability": "in_stock",
+      "purchase_url": "https://myborosil.com/products/hot-fresh-insulated-stainless-steel-lunchbox-3",
+      "retailer": "Borosil official store",
+      "image_url": null,
+      "materials": [
+        [
+          "containers",
+          "stainless steel",
+          "verified"
+        ],
+        [
+          "lids",
+          "not stated",
+          "unknown"
+        ]
+      ],
+      "specs": {
+        "Set": "3 containers (420 ml x 2 + 350 ml)",
+        "Insulation": "Vacuum insulated",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Vacuum insulated"
+      ],
+      "attrs": {
+        "material_key": "stainless_steel",
+        "contains_plastic": "unknown",
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_metal",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "office",
+        "college",
+        "lunch",
+        "travel",
+        "hot",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://myborosil.com/products/hot-fresh-insulated-stainless-steel-lunchbox-3",
+          "label": "Borosil product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/borosil-hot-n-fresh-lunchbox-3.jpg"
+    },
+    {
+      "id": "borosil-feast-steel-square-tiffin-3",
+      "name": "Feast Stainless Steel Square Tiffin Box Set of 3",
+      "brand": "Borosil",
+      "category": "food_storage",
+      "product_type": "stainless steel tiffin box",
+      "swap_group": "lunch_box",
+      "description": "Three square 400 ml stainless steel containers with a carry frame, sized for a full home-cooked lunch.",
+      "price_inr": 1190,
+      "mrp_inr": 1450,
+      "price_note": "Listed price for the set of 3 x 400 ml.",
+      "availability": "in_stock",
+      "purchase_url": "https://myborosil.com/products/borosil-feast-steel-square-tiffin-box-set-3-400ml",
+      "retailer": "Borosil official store",
+      "image_url": null,
+      "materials": [
+        [
+          "containers",
+          "stainless steel",
+          "verified"
+        ],
+        [
+          "lids",
+          "not stated",
+          "unknown"
+        ]
+      ],
+      "specs": {
+        "Set": "3 x 400 ml",
+        "Material": "Stainless steel",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Leak-proof"
+      ],
+      "attrs": {
+        "material_key": "stainless_steel",
+        "contains_plastic": "unknown",
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_metal",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "office",
+        "college",
+        "lunch",
+        "family",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://myborosil.com/products/borosil-feast-steel-square-tiffin-box-set-3-400ml",
+          "label": "Borosil product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/borosil-feast-steel-square-tiffin-3.jpg"
+    },
+    {
+      "id": "borosil-feast-steel-round-lunch-3",
+      "name": "Feast Stainless Steel Round Lunch Box Set of 3",
+      "brand": "Borosil",
+      "category": "food_storage",
+      "product_type": "stainless steel tiffin box",
+      "swap_group": "lunch_box",
+      "description": "Three round 400 ml stainless steel lunch containers, a compact steel alternative to plastic tiffins for school and office.",
+      "price_inr": 829,
+      "mrp_inr": 1065,
+      "price_note": "Listed price for the set of 3 x 400 ml.",
+      "availability": "in_stock",
+      "purchase_url": "https://myborosil.com/products/feast-steel-tiffin-box-school-office-lunch-400x3",
+      "retailer": "Borosil official store",
+      "image_url": null,
+      "materials": [
+        [
+          "containers",
+          "stainless steel",
+          "verified"
+        ],
+        [
+          "lids",
+          "not stated",
+          "unknown"
+        ]
+      ],
+      "specs": {
+        "Set": "3 x 400 ml",
+        "Material": "Stainless steel",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Leak-proof"
+      ],
+      "attrs": {
+        "material_key": "stainless_steel",
+        "contains_plastic": "unknown",
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_metal",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "office",
+        "college",
+        "lunch",
+        "family",
+        "budget",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://myborosil.com/products/feast-steel-tiffin-box-school-office-lunch-400x3",
+          "label": "Borosil product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/borosil-feast-steel-round-lunch-3.jpg"
+    },
+    {
+      "id": "borosil-alfa-blue-glass-lunch-3",
+      "name": "Alfa Blue Round Glass Lunch Box Set of 3",
+      "brand": "Borosil",
+      "category": "food_storage",
+      "product_type": "borosilicate glass lunch box",
+      "swap_group": "lunch_box",
+      "description": "Three 400 ml borosilicate glass containers with BPA-free plastic lids, made for microwave reheating and leak-proof carrying.",
+      "price_inr": 1199,
+      "mrp_inr": 1595,
+      "price_note": "Listed price for the set of 3 x 400 ml.",
+      "availability": "in_stock",
+      "purchase_url": "https://myborosil.com/products/alfa-blue-tiffin-box-school-office-lunch-400x3",
+      "retailer": "Borosil official store",
+      "image_url": null,
+      "materials": [
+        [
+          "containers",
+          "borosilicate glass",
+          "verified"
+        ],
+        [
+          "lids",
+          "BPA-free plastic",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Set": "3 x 400 ml",
+        "Material": "Borosilicate glass",
+        "Lid": "BPA-free plastic",
+        "Microwave safe": "Yes"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Microwave safe",
+        "Leak-proof"
+      ],
+      "attrs": {
+        "material_key": "borosilicate_glass",
+        "contains_plastic": true,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_glass",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "office",
+        "college",
+        "lunch",
+        "kitchen",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://myborosil.com/products/alfa-blue-tiffin-box-school-office-lunch-400x3",
+          "label": "Borosil product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "madhu-wrap-large-rect-2",
+      "name": "2 Large Rectangle Madhu Wrap Reusable Beeswax Food Wraps",
+      "brand": "Madhu Wrap",
+      "category": "food_storage",
+      "product_type": "reusable beeswax food wrap",
+      "swap_group": "food_wrap",
+      "description": "Two 30 x 35 cm beeswax-coated cotton wraps that replace cling film for covering bowls and wrapping food. Washable and reusable.",
+      "price_inr": 468,
+      "mrp_inr": 520,
+      "price_note": "Listed sale price on the retailer (Brown Living).",
+      "availability": "in_stock",
+      "purchase_url": "https://www.brownliving.in/products/2-large-rectangle-12-x-14-madhu-wrap-reusable-beeswax-food-wrap",
+      "retailer": "Brown Living",
+      "image_url": null,
+      "materials": [
+        [
+          "wrap",
+          "cotton coated with beeswax",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Size": "30 cm x 35 cm",
+        "Pack": "2 wraps"
+      },
+      "packaging": {
+        "text": "Not described in the listing.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Reusable",
+        "Washable"
+      ],
+      "attrs": {
+        "material_key": "beeswax",
+        "contains_plastic": false,
+        "reuse_class": "reusable_months",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "food storage",
+        "home",
+        "plastic-free",
+        "zero waste"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brownliving.in/products/2-large-rectangle-12-x-14-madhu-wrap-reusable-beeswax-food-wrap",
+          "label": "Brown Living product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "madhu-wrap-medium-2",
+      "name": "2 Medium Madhu Wrap Reusable Beeswax Food Wraps",
+      "brand": "Madhu Wrap",
+      "category": "food_storage",
+      "product_type": "reusable beeswax food wrap",
+      "swap_group": "food_wrap",
+      "description": "Two 27 x 30 cm beeswax food wraps for wrapping cut fruit, cheese and sandwiches in place of cling film.",
+      "price_inr": 350,
+      "mrp_inr": 375,
+      "price_note": "Listed sale price on the retailer (Brown Living).",
+      "availability": "in_stock",
+      "purchase_url": "https://www.brownliving.in/products/2-medium-10-5-x-12-madhu-wrap-reusable-beeswax-food-wraps",
+      "retailer": "Brown Living",
+      "image_url": null,
+      "materials": [
+        [
+          "wrap",
+          "cotton coated with beeswax",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Size": "27 cm x 30 cm",
+        "Pack": "2 wraps"
+      },
+      "packaging": {
+        "text": "Not described in the listing.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Reusable",
+        "Washable"
+      ],
+      "attrs": {
+        "material_key": "beeswax",
+        "contains_plastic": false,
+        "reuse_class": "reusable_months",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "food storage",
+        "home",
+        "budget",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brownliving.in/products/2-medium-10-5-x-12-madhu-wrap-reusable-beeswax-food-wraps",
+          "label": "Brown Living product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "madhu-wrap-large-square-2",
+      "name": "2 Large Square Madhu Wrap Reusable Beeswax Wraps",
+      "brand": "Madhu Wrap",
+      "category": "food_storage",
+      "product_type": "reusable beeswax food wrap",
+      "swap_group": "food_wrap",
+      "description": "Two 14 x 14 inch square beeswax wraps for covering bowls and plates, hand-washable and reusable for months.",
+      "price_inr": 508,
+      "mrp_inr": 565,
+      "price_note": "Listed sale price on the retailer (Brown Living).",
+      "availability": "in_stock",
+      "purchase_url": "https://www.brownliving.in/products/2-large-square-14-x-14-madhu-wrap-reusable-beeswax-wrap",
+      "retailer": "Brown Living",
+      "image_url": null,
+      "materials": [
+        [
+          "wrap",
+          "cotton coated with beeswax",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Size": "14 x 14 inch",
+        "Pack": "2 wraps"
+      },
+      "packaging": {
+        "text": "Not described in the listing.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Reusable",
+        "Washable"
+      ],
+      "attrs": {
+        "material_key": "beeswax",
+        "contains_plastic": false,
+        "reuse_class": "reusable_months",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "food storage",
+        "home",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://www.brownliving.in/products/2-large-square-14-x-14-madhu-wrap-reusable-beeswax-wrap",
+          "label": "Brown Living product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "tintbox-glass-lunch-box-300",
+      "name": "Borosilicate Glass Lunch Box with Silicone Sleeve, 300 ml",
+      "brand": "TintBox",
+      "category": "food_storage",
+      "product_type": "borosilicate glass food container",
+      "swap_group": "food_container",
+      "description": "A 300 ml borosilicate glass container with a silicone sleeve, sold as a leak-proof single-portion lunch box. The page states it is BPA-free.",
+      "price_inr": 699,
+      "mrp_inr": 999,
+      "price_note": "Listed sale price; currently shown as sold out on the brand store.",
+      "availability": "sold_out",
+      "purchase_url": "https://tintbox.in/products/glass-lunch-box-online",
+      "retailer": "TintBox official store",
+      "image_url": null,
+      "materials": [
+        [
+          "container",
+          "borosilicate glass",
+          "verified"
+        ],
+        [
+          "sleeve",
+          "silicone",
+          "verified"
+        ],
+        [
+          "lid",
+          "plastic (BPA-free stated)",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Capacity": "300 ml",
+        "Material": "Borosilicate glass with silicone sleeve",
+        "BPA free": "Yes"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Leak-proof",
+        "BPA-free"
+      ],
+      "attrs": {
+        "material_key": "borosilicate_glass",
+        "contains_plastic": true,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_glass",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "office",
+        "lunch",
+        "kitchen",
+        "travel",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://tintbox.in/products/glass-lunch-box-online",
+          "label": "TintBox product page"
+        }
+      ],
+      "verification": "page"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <title>water bottle illustration</title>
+  <ellipse cx="80" cy="102" rx="36" ry="4" fill="#e0dace"/>
+  <g transform="translate(23 2) scale(1.14)" fill="#c5d2bc" stroke="#385344" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M42 10h16v10H42z M43 20v9q0 4-7 11v42q0 6 6 6h16q6 0 6-6V40q-7-7-7-11v-9z M41 44v29"/>
+  </g>
+</svg>

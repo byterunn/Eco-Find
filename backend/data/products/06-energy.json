@@ -1,0 +1,578 @@
+{
+  "products": [
+    {
+      "id": "havells-led-plus-9w-b22",
+      "name": "LED Plus 9 W B22 Cool Day Light Lamp V7",
+      "brand": "Havells",
+      "category": "energy",
+      "product_type": "LED bulb",
+      "swap_group": "lighting",
+      "description": "A 9 W B22 LED bulb with a stated 15,000-hour life and built-in 4 kV surge protection. Havells states it saves up to 85% energy compared with an ordinary incandescent lamp.",
+      "price_inr": 70,
+      "mrp_inr": 150,
+      "price_note": "Special price on the Havells store; MRP ₹150.",
+      "availability": "in_stock",
+      "purchase_url": "https://havells.com/led-plus-9-w-b22-cdl-lamp-v7-lhldddbnl5r009.html",
+      "retailer": "Havells official store",
+      "image_url": null,
+      "materials": [
+        [
+          "lamp",
+          "LED with electronic driver and plastic housing",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Wattage": "9 W",
+        "Base": "B22",
+        "Life": "15,000 hours",
+        "Warranty": "1 year",
+        "Surge protection": "4 kV"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Saves up to 85% energy vs incandescent",
+        "15,000 hour life"
+      ],
+      "attrs": {
+        "material_key": "electronics",
+        "contains_plastic": true,
+        "reuse_class": "durable_appliance",
+        "eol": "e_waste_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": 12
+      },
+      "tags": [
+        "home",
+        "lighting",
+        "energy saving",
+        "budget",
+        "daily"
+      ],
+      "sources": [
+        {
+          "url": "https://havells.com/led-plus-9-w-b22-cdl-lamp-v7-lhldddbnl5r009.html",
+          "label": "Havells product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/havells-led-plus-9w-b22.webp"
+    },
+    {
+      "id": "atomberg-efficio-alpha-fan",
+      "name": "Efficio Alpha 1200 mm BLDC Ceiling Fan",
+      "brand": "Atomberg",
+      "category": "energy",
+      "product_type": "BLDC ceiling fan",
+      "swap_group": "ceiling_fan",
+      "description": "A 1200 mm three-blade ceiling fan with a BLDC motor and remote control. Atomberg's BLDC fans are marketed on lower electricity use than conventional induction-motor fans.",
+      "price_inr": 2849,
+      "mrp_inr": 5600,
+      "price_note": "Listed price for the 1200 mm gloss black variant.",
+      "availability": "in_stock",
+      "purchase_url": "https://atomberg.com/products/shop-ceiling-fans-atomberg-efficio-alpha-bldc-motor-with-remote-3-blade-ceiling-fan",
+      "retailer": "Atomberg official store",
+      "image_url": null,
+      "materials": [
+        [
+          "blades",
+          "not stated for this variant",
+          "unknown"
+        ],
+        [
+          "motor and housing",
+          "BLDC motor with metal and plastic parts",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Sweep": "1200 mm",
+        "Motor": "BLDC",
+        "Control": "Remote + LED indicators",
+        "Blades": "3"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "BEE 5-star rated (brand listing)",
+          "kind": "energy_label",
+          "scope": "product",
+          "note": "Star rating as stated on the product listing."
+        }
+      ],
+      "claims": [
+        "Energy saving BLDC motor",
+        "5 star rated"
+      ],
+      "attrs": {
+        "material_key": "electronics",
+        "contains_plastic": true,
+        "reuse_class": "durable_appliance",
+        "eol": "e_waste_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "home",
+        "cooling",
+        "energy saving",
+        "summer",
+        "bedroom"
+      ],
+      "sources": [
+        {
+          "url": "https://atomberg.com/products/shop-ceiling-fans-atomberg-efficio-alpha-bldc-motor-with-remote-3-blade-ceiling-fan",
+          "label": "Atomberg product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/atomberg-efficio-alpha-fan.jpg"
+    },
+    {
+      "id": "atomberg-ameza-fan",
+      "name": "Ameza 1200 mm BLDC Ceiling Fan",
+      "brand": "Atomberg",
+      "category": "energy",
+      "product_type": "BLDC ceiling fan",
+      "swap_group": "ceiling_fan",
+      "description": "A 1200 mm BLDC ceiling fan with a remote control, offered in five colours. It uses a direct-current motor instead of the induction motor found in most ceiling fans.",
+      "price_inr": 2699,
+      "mrp_inr": 5600,
+      "price_note": "Listed price for the 1200 mm black variant.",
+      "availability": "in_stock",
+      "purchase_url": "https://atomberg.com/products/shop-ceiling-fans-atomberg-ameza-bldc-motor-with-remote-3-blade-ceiling-fan-2",
+      "retailer": "Atomberg official store",
+      "image_url": null,
+      "materials": [
+        [
+          "blades",
+          "not stated for this variant",
+          "unknown"
+        ],
+        [
+          "motor and housing",
+          "BLDC motor with metal and plastic parts",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Sweep": "1200 mm",
+        "Motor": "BLDC",
+        "Control": "Remote",
+        "Blades": "3"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "BEE 5-star rated (brand listing)",
+          "kind": "energy_label",
+          "scope": "product",
+          "note": "Star rating as stated on the product listing."
+        }
+      ],
+      "claims": [
+        "Energy saving BLDC motor"
+      ],
+      "attrs": {
+        "material_key": "electronics",
+        "contains_plastic": true,
+        "reuse_class": "durable_appliance",
+        "eol": "e_waste_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "home",
+        "cooling",
+        "energy saving",
+        "budget",
+        "bedroom"
+      ],
+      "sources": [
+        {
+          "url": "https://atomberg.com/products/shop-ceiling-fans-atomberg-ameza-bldc-motor-with-remote-3-blade-ceiling-fan-2",
+          "label": "Atomberg product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "atomberg-renesa-prime-crest-fan",
+      "name": "Renesa Prime Crest 1200 mm BLDC Ceiling Fan",
+      "brand": "Atomberg",
+      "category": "energy",
+      "product_type": "BLDC ceiling fan",
+      "swap_group": "ceiling_fan",
+      "description": "A 5-star BLDC ceiling fan compatible with a step regulator, listed with a 2+1 year warranty and low-noise operation.",
+      "price_inr": 3799,
+      "mrp_inr": 6600,
+      "price_note": "Listed price for the 1200 mm gloss black variant.",
+      "availability": "in_stock",
+      "purchase_url": "https://atomberg.com/products/atomberg-renesa-prime-crest-ceiling-fan",
+      "retailer": "Atomberg official store",
+      "image_url": null,
+      "materials": [
+        [
+          "blades",
+          "not stated for this variant",
+          "unknown"
+        ],
+        [
+          "motor and housing",
+          "BLDC motor with metal and plastic parts",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Sweep": "1200 mm",
+        "Motor": "BLDC",
+        "Control": "Step regulator",
+        "Warranty": "2+1 years"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "BEE 5-star rated (brand listing)",
+          "kind": "energy_label",
+          "scope": "product",
+          "note": "Star rating as stated on the product listing."
+        }
+      ],
+      "claims": [
+        "Low noise",
+        "Energy saving BLDC motor"
+      ],
+      "attrs": {
+        "material_key": "electronics",
+        "contains_plastic": true,
+        "reuse_class": "durable_appliance",
+        "eol": "e_waste_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": 36
+      },
+      "tags": [
+        "home",
+        "cooling",
+        "energy saving",
+        "bedroom"
+      ],
+      "sources": [
+        {
+          "url": "https://atomberg.com/products/atomberg-renesa-prime-crest-ceiling-fan",
+          "label": "Atomberg product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/atomberg-renesa-prime-crest-fan.png"
+    },
+    {
+      "id": "atomberg-renesa-epoque-fan",
+      "name": "Renesa Epoque 1200 mm BLDC Ceiling Fan with Remote",
+      "brand": "Atomberg",
+      "category": "energy",
+      "product_type": "BLDC ceiling fan",
+      "swap_group": "ceiling_fan",
+      "description": "A 1200 mm BLDC ceiling fan with remote control, listed at 35 W and 360 RPM with aluminium blades and a 1+1 year warranty.",
+      "price_inr": 3599,
+      "mrp_inr": 6100,
+      "price_note": "Listed price for the 1200 mm gloss black variant.",
+      "availability": "in_stock",
+      "purchase_url": "https://atomberg.com/products/atomberg-renesa-epoque-ceiling-fan",
+      "retailer": "Atomberg official store",
+      "image_url": null,
+      "materials": [
+        [
+          "blades",
+          "aluminium",
+          "verified"
+        ],
+        [
+          "motor and housing",
+          "BLDC motor with metal and plastic parts",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Sweep": "1200 mm",
+        "Power": "35 W",
+        "Speed": "360 RPM",
+        "Air flow": "235 m³/min",
+        "Warranty": "1+1 years"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "BEE 5-star rated (brand listing)",
+          "kind": "energy_label",
+          "scope": "product",
+          "note": "Star rating as stated on the product listing."
+        }
+      ],
+      "claims": [
+        "5 star rated",
+        "Low noise"
+      ],
+      "attrs": {
+        "material_key": "electronics",
+        "contains_plastic": true,
+        "reuse_class": "durable_appliance",
+        "eol": "e_waste_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": 24
+      },
+      "tags": [
+        "home",
+        "cooling",
+        "energy saving",
+        "bedroom"
+      ],
+      "sources": [
+        {
+          "url": "https://atomberg.com/products/atomberg-renesa-epoque-ceiling-fan",
+          "label": "Atomberg product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/atomberg-renesa-epoque-fan.png"
+    },
+    {
+      "id": "atomberg-renesa-halo-fan",
+      "name": "Renesa Halo 1200 mm BLDC Ceiling Fan",
+      "brand": "Atomberg",
+      "category": "energy",
+      "product_type": "BLDC ceiling fan",
+      "swap_group": "ceiling_fan",
+      "description": "A 1200 mm BLDC ceiling fan with remote control and LED indicators, listed with a 2+1 year warranty in thirteen colourways.",
+      "price_inr": 4199,
+      "mrp_inr": 7500,
+      "price_note": "Listed price for the 1200 mm midnight black variant.",
+      "availability": "in_stock",
+      "purchase_url": "https://atomberg.com/atomberg-renesa-halo-bldc-motor-3-blade-ceiling-fan",
+      "retailer": "Atomberg official store",
+      "image_url": null,
+      "materials": [
+        [
+          "blades",
+          "not stated for this variant",
+          "unknown"
+        ],
+        [
+          "motor and housing",
+          "BLDC motor with metal and plastic parts",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Sweep": "1200 mm",
+        "Motor": "BLDC",
+        "Control": "Remote",
+        "Warranty": "2+1 years"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "BEE 5-star rated (brand listing)",
+          "kind": "energy_label",
+          "scope": "product",
+          "note": "Star rating as stated on the product listing."
+        }
+      ],
+      "claims": [
+        "Energy saving BLDC motor",
+        "LED indicators"
+      ],
+      "attrs": {
+        "material_key": "electronics",
+        "contains_plastic": true,
+        "reuse_class": "durable_appliance",
+        "eol": "e_waste_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": 36
+      },
+      "tags": [
+        "home",
+        "cooling",
+        "energy saving",
+        "bedroom"
+      ],
+      "sources": [
+        {
+          "url": "https://atomberg.com/atomberg-renesa-halo-bldc-motor-3-blade-ceiling-fan",
+          "label": "Atomberg product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "atomberg-renesa-enzel-fan",
+      "name": "Renesa Enzel 1200 mm BLDC Ceiling Fan",
+      "brand": "Atomberg",
+      "category": "energy",
+      "product_type": "BLDC ceiling fan",
+      "swap_group": "ceiling_fan",
+      "description": "A 1200 mm BLDC ceiling fan with remote control and LED indicators, sold in ten finishes.",
+      "price_inr": 3949,
+      "mrp_inr": 6600,
+      "price_note": "Listed price for the 1200 mm gloss black variant.",
+      "availability": "in_stock",
+      "purchase_url": "https://atomberg.com/products/atomberg-renesa-enzel-bldc-motor-3-blade-ceiling-fan",
+      "retailer": "Atomberg official store",
+      "image_url": null,
+      "materials": [
+        [
+          "blades",
+          "not stated for this variant",
+          "unknown"
+        ],
+        [
+          "motor and housing",
+          "BLDC motor with metal and plastic parts",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Sweep": "1200 mm",
+        "Motor": "BLDC",
+        "Control": "Remote",
+        "Blades": "3"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "BEE 5-star rated (brand listing)",
+          "kind": "energy_label",
+          "scope": "product",
+          "note": "Star rating as stated on the product listing."
+        }
+      ],
+      "claims": [
+        "Energy saving BLDC motor"
+      ],
+      "attrs": {
+        "material_key": "electronics",
+        "contains_plastic": true,
+        "reuse_class": "durable_appliance",
+        "eol": "e_waste_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "home",
+        "cooling",
+        "energy saving",
+        "bedroom"
+      ],
+      "sources": [
+        {
+          "url": "https://atomberg.com/products/atomberg-renesa-enzel-bldc-motor-3-blade-ceiling-fan",
+          "label": "Atomberg product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "atomberg-studio-nexus-fan",
+      "name": "Studio Nexus Smart 1200 mm BLDC Ceiling Fan",
+      "brand": "Atomberg",
+      "category": "energy",
+      "product_type": "BLDC ceiling fan",
+      "swap_group": "ceiling_fan",
+      "description": "A smart 1200 mm BLDC ceiling fan with IoT control, remote and a built-in Moonbeam light, listed with a 3+2 year warranty.",
+      "price_inr": 5099,
+      "mrp_inr": 8800,
+      "price_note": "Listed price for the 1200 mm pearl white variant.",
+      "availability": "in_stock",
+      "purchase_url": "https://atomberg.com/products/atomberg-studio-nexus-bldc-motor-3-blade-ceiling-fan",
+      "retailer": "Atomberg official store",
+      "image_url": null,
+      "materials": [
+        [
+          "blades",
+          "not stated for this variant",
+          "unknown"
+        ],
+        [
+          "motor and housing",
+          "BLDC motor with metal and plastic parts",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Sweep": "1200 mm",
+        "Motor": "BLDC",
+        "Smart control": "IoT + remote",
+        "Warranty": "3+2 years",
+        "Light": "Moonbeam LED"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "BEE 5-star rated (brand listing)",
+          "kind": "energy_label",
+          "scope": "product",
+          "note": "Star rating as stated on the product listing."
+        }
+      ],
+      "claims": [
+        "Smart fan with IoT control",
+        "Energy saving BLDC motor"
+      ],
+      "attrs": {
+        "material_key": "electronics",
+        "contains_plastic": true,
+        "reuse_class": "durable_appliance",
+        "eol": "e_waste_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": 60
+      },
+      "tags": [
+        "home",
+        "cooling",
+        "energy saving",
+        "smart home",
+        "bedroom"
+      ],
+      "sources": [
+        {
+          "url": "https://atomberg.com/products/atomberg-studio-nexus-bldc-motor-3-blade-ceiling-fan",
+          "label": "Atomberg product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/atomberg-studio-nexus-fan.png"
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "products": [
+    {
+      "id": "borosil-crysto-glass-bottle-1l",
+      "name": "Crysto Wide Mouth Clear Glass Bottle, 1 L",
+      "brand": "Borosil",
+      "category": "drinkware",
+      "product_type": "borosilicate glass water bottle",
+      "swap_group": "water_bottle",
+      "description": "Wide-mouth borosilicate glass bottle with a screw lid, sold in 750 ml and 1 L sizes. Borosil states the glass will not turn cloudy with repeated use and is resistant to temperature change.",
+      "price_inr": 556,
+      "mrp_inr": 655,
+      "price_note": "Listed price for the 1 L black-lid variant.",
+      "availability": "in_stock",
+      "purchase_url": "https://myborosil.com/products/borosil-crysto-glass-bottle-w-black-lid",
+      "retailer": "Borosil official store",
+      "image_url": null,
+      "materials": [
+        [
+          "body",
+          "borosilicate glass",
+          "verified"
+        ],
+        [
+          "lid",
+          "black plastic lid (polymer not stated)",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Capacity": "1 L",
+        "Material": "Borosilicate glass",
+        "Lid": "Black plastic screw lid",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Leak-proof",
+        "Airtight",
+        "Will not turn cloudy with use"
+      ],
+      "attrs": {
+        "material_key": "borosilicate_glass",
+        "contains_plastic": true,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_glass",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "office",
+        "college",
+        "gym",
+        "travel",
+        "everyday",
+        "kitchen"
+      ],
+      "sources": [
+        {
+          "url": "https://myborosil.com/products/borosil-crysto-glass-bottle-w-black-lid",
+          "label": "Borosil product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "borosil-neo-glass-bottle-550",
+      "name": "Neo Borosilicate Glass Bottle, Pink Lid, 550 ml",
+      "brand": "Borosil",
+      "category": "drinkware",
+      "product_type": "borosilicate glass water bottle",
+      "swap_group": "water_bottle",
+      "description": "Compact 550 ml borosilicate glass bottle with a coloured screw lid and a silicone sleeve option. Borosil states the glass resists thermal shock and stays clear over time.",
+      "price_inr": 340,
+      "mrp_inr": 425,
+      "price_note": "Listed price for the 550 ml pink-lid variant.",
+      "availability": "in_stock",
+      "purchase_url": "https://myborosil.com/products/neo-borosilicate-glass-water-bottle-pink-550ml-550-ml",
+      "retailer": "Borosil official store",
+      "image_url": null,
+      "materials": [
+        [
+          "body",
+          "borosilicate glass",
+          "verified"
+        ],
+        [
+          "lid",
+          "coloured plastic lid (polymer not stated)",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Capacity": "550 ml",
+        "Material": "Borosilicate glass",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Thermal shock resistant",
+        "Retains clarity"
+      ],
+      "attrs": {
+        "material_key": "borosilicate_glass",
+        "contains_plastic": true,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_glass",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "college",
+        "office",
+        "gym",
+        "travel",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://myborosil.com/products/neo-borosilicate-glass-water-bottle-pink-550ml-550-ml",
+          "label": "Borosil product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "borosil-crysto-narrow-750",
+      "name": "Crysto Narrow Mouth Glass Bottle, Steel Lid, 750 ml",
+      "brand": "Borosil",
+      "category": "drinkware",
+      "product_type": "borosilicate glass water bottle",
+      "swap_group": "water_bottle",
+      "description": "Narrow-mouth borosilicate glass bottle with a stainless steel lid, 750 ml. The narrow neck suits sipping on the move.",
+      "price_inr": 327,
+      "mrp_inr": 505,
+      "price_note": "Listed price for the 750 ml steel-lid variant.",
+      "availability": "in_stock",
+      "purchase_url": "https://myborosil.com/products/crysto-borosilicate-glass-bottle-steel-lid-1l-750-ml",
+      "retailer": "Borosil official store",
+      "image_url": null,
+      "materials": [
+        [
+          "body",
+          "borosilicate glass",
+          "verified"
+        ],
+        [
+          "lid",
+          "stainless steel",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Capacity": "750 ml",
+        "Material": "Borosilicate glass",
+        "Lid": "Stainless steel",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Leak-proof",
+        "Narrow mouth for easy sipping"
+      ],
+      "attrs": {
+        "material_key": "borosilicate_glass",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_glass",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "office",
+        "college",
+        "travel",
+        "everyday",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://myborosil.com/products/crysto-borosilicate-glass-bottle-steel-lid-1l-750-ml",
+          "label": "Borosil product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "milton-aura-thermosteel-bottle",
+      "name": "Aura Thermosteel Bottle",
+      "brand": "Milton",
+      "category": "drinkware",
+      "product_type": "insulated stainless steel water bottle",
+      "swap_group": "water_bottle",
+      "description": "Double-walled vacuum-insulated steel bottle sold in 500 ml, 750 ml and 1 L sizes with five colour options. Milton lists a 1-year warranty on the range.",
+      "price_inr": 761,
+      "mrp_inr": 900,
+      "price_note": "Listed sale price for the 500 ml variant on the brand's collection page.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.milton.in/products/aura-thermosteel-bottle",
+      "retailer": "Milton official store",
+      "image_url": null,
+      "materials": [
+        [
+          "body",
+          "stainless steel (grade not stated on the page)",
+          "inferred"
+        ],
+        [
+          "lid",
+          "plastic lid (polymer not stated)",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Capacity": "500 / 750 / 1000 ml",
+        "Insulation": "Double-wall vacuum",
+        "Warranty": "1 year (product page)"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Keeps drinks hot or cold",
+        "Leak-proof"
+      ],
+      "attrs": {
+        "material_key": "stainless_steel",
+        "contains_plastic": true,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_metal",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": 12
+      },
+      "tags": [
+        "office",
+        "college",
+        "gym",
+        "travel",
+        "hot",
+        "cold",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://www.milton.in/products/aura-thermosteel-bottle",
+          "label": "Milton product page"
+        },
+        {
+          "url": "https://www.milton.in/collections/1-litre-water-bottle",
+          "label": "Milton 1 litre bottle collection"
+        }
+      ],
+      "verification": "page",
+      "image": "images/milton-aura-thermosteel-bottle.png"
+    },
+    {
+      "id": "borosil-thermo-steel-bottle-1l",
+      "name": "Thermo 1 L Double Wall Stainless Steel Water Bottle",
+      "brand": "Borosil",
+      "category": "drinkware",
+      "product_type": "insulated stainless steel water bottle",
+      "swap_group": "water_bottle",
+      "description": "1 litre double-walled vacuum-insulated stainless steel bottle with a leak-proof lid, marketed for school, college, office, gym and travel. The listing states a 1-year warranty.",
+      "price_inr": 999,
+      "mrp_inr": 1315,
+      "price_note": "Amazon.in listed price on the verification date.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.amazon.in/Borosil-Thermo-Stainless-Certified-Insulated/dp/B0FMYJC2GV",
+      "retailer": "Amazon India",
+      "image_url": null,
+      "materials": [
+        [
+          "body",
+          "stainless steel",
+          "verified"
+        ],
+        [
+          "lid",
+          "plastic lid (polymer not stated)",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Capacity": "1 L",
+        "Insulation": "Double-wall vacuum, 24 h hot/cold (brand claim)",
+        "Warranty": "1 year"
+      },
+      "packaging": {
+        "text": "Not described in the listing.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "24-hour hot or cold retention",
+        "Leak-proof"
+      ],
+      "attrs": {
+        "material_key": "stainless_steel",
+        "contains_plastic": true,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_metal",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": 12
+      },
+      "tags": [
+        "office",
+        "college",
+        "gym",
+        "travel",
+        "hot",
+        "cold",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amazon.in/Borosil-Thermo-Stainless-Certified-Insulated/dp/B0FMYJC2GV",
+          "label": "Amazon.in product listing"
+        }
+      ],
+      "verification": "page"
+    }
+  ]
+}

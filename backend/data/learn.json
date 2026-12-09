@@ -1,0 +1,82 @@
+{
+  "title": "Make Greener Choices",
+  "intro": "Practical guidance for reading labels, choosing reusables and disposing of things properly in India. Nothing here depends on a product in the catalogue, and none of it replaces checking the actual label on the item in your hand.",
+  "sections": [
+    {
+      "id": "labels",
+      "title": "How to read sustainability labels",
+      "summary": "A label is only useful if you know what it certifies and what it does not.",
+      "points": [
+        {"label": "FSC (Forest Stewardship Council)", "text": "Covers the forest management behind paper and wood. It says nothing about how much energy the paper mill used, or whether the product will actually be recycled."},
+        {"label": "GOTS (Global Organic Textile Standard)", "text": "Covers organic fibre content and processing chemicals through the supply chain, and includes social criteria. It does not cover how long you will wear the garment."},
+        {"label": "BEE star rating", "text": "A Bureau of Energy Efficiency label that compares electricity use within an appliance category. A 5-star fan is efficient for a fan; it does not make a fan 'sustainable' in every respect."},
+        {"label": "ISI / BIS mark", "text": "A safety and quality conformity mark. Useful for electricals and food-contact items, but it is not an environmental certification."},
+        {"label": "ISO 14001", "text": "Certifies that a company runs an environmental management system. It is a company-level certificate and says nothing specific about the product in your hand."},
+        {"label": "Ecocert 'compliant ingredients'", "text": "Usually means some ingredients meet an organic-input standard. It is not the same as a certified organic finished product."},
+        {"label": "'100% natural', 'eco-friendly', 'green'", "text": "Marketing words with no agreed legal definition in India. Treat them as a prompt to look for a named standard and a certificate number."}
+      ]
+    },
+    {
+      "id": "plastics",
+      "title": "Reducing single-use plastics without overbuying",
+      "summary": "The greenest reusable is the one you already own and keep using.",
+      "points": [
+        {"label": "Use what you have first", "text": "A steel bottle you already own beats a new one. Replace things when they wear out, not when you learn about them."},
+        {"label": "Reuse beats material choice", "text": "A plastic bag reused fifty times has a smaller footprint than a cotton bag used five times. Reusables pay back through repetition."},
+        {"label": "Know India's weak spots", "text": "Flexible plastic (films, pouches, multilayer sachets) is the hardest stream to recycle here. Reducing it matters more than switching bottle materials."},
+        {"label": "Refuse before recycling", "text": "Carrying a bag, a bottle and a spoon removes the waste before recycling even begins."}
+      ]
+    },
+    {
+      "id": "reusables",
+      "title": "Choosing reusable products that actually last",
+      "summary": "Durability, not the colour of the packaging, decides the benefit.",
+      "points": [
+        {"label": "Look for the steel grade", "text": "18/8 or 304 stainless steel resists corrosion; unstated grades are a gamble for food contact."},
+        {"label": "Check the weak point", "text": "On a glass bottle the lid and gasket fail first; on a steel tiffin it is the clips. Spare parts matter more than the body."},
+        {"label": "Warranty is a proxy for durability", "text": "A stated warranty tells you the maker expects the product to survive normal use. No warranty information means the durability cannot be scored."},
+        {"label": "Match it to your routine", "text": "A 1 litre bottle you never carry helps nobody. Choose the size you will actually take with you."}
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Understanding product materials",
+      "summary": "Every material has a trade-off; 'natural' is not automatically better.",
+      "points": [
+        {"label": "Stainless steel", "text": "Very durable and widely recycled as scrap, but mining and steelmaking are energy-intensive. The benefit accrues over years of use."},
+        {"label": "Glass", "text": "Inert, does not hold flavours, and recyclable, but heavy to transport and breakable. Borosilicate handles temperature change better than soda-lime glass."},
+        {"label": "Bamboo", "text": "Fast-growing and renewable, but often glued, coated or shipped long distances, and the coatings are rarely disclosed."},
+        {"label": "Cotton and jute", "text": "Plant fibres, but cotton is water- and pesticide-intensive unless organic; jute needs little irrigation. Both biodegrade, and both benefit from long use."},
+        {"label": "Terracotta", "text": "Low-tech fired clay, often local, inert at end of life, but fragile and heavy."},
+        {"label": "Silicone", "text": "Long-lasting and flexible, but fossil-derived and not recycled in practice. Good as a long-life replacement, poor as a disposable."},
+        {"label": "Plastic", "text": "Light and cheap, but made from fossil feedstock, degrades in quality on each recycle, and flexible plastic is rarely collected in India."}
+      ]
+    },
+    {
+      "id": "disposal",
+      "title": "Responsible disposal",
+      "summary": "Sorting correctly is what makes the recycling claim true.",
+      "points": [
+        {"label": "E-waste", "text": "Fans, LED bulbs, chargers and anything with a circuit board go to an authorised e-waste recycler or a brand take-back point, never into household waste."},
+        {"label": "Glass and metal", "text": "Rinse and give to a local scrap collector or kabadiwala. Broken glass should be wrapped and labelled before it goes out."},
+        {"label": "Paper", "text": "Keep it dry and free of food. Greasy paper and laminated cartons are usually not recyclable."},
+        {"label": "Food waste", "text": "Home composting (a terracotta khamba or a simple bin) keeps wet waste out of landfill, where it would generate methane."},
+        {"label": "Sanitary waste", "text": "Disposable pads and tampons should be wrapped and put in dry/domestic waste, never flushed. Reusable cups need sterilising between cycles."},
+        {"label": "Batteries and bulbs", "text": "Tube lights and CFLs contain mercury and need a hazardous-waste drop-off; LEDs do not, but still belong in e-waste."}
+      ]
+    },
+    {
+      "id": "greenwashing",
+      "title": "Spotting greenwashing",
+      "summary": "A short checklist for claims that sound better than they are.",
+      "points": [
+        {"label": "Absolute words", "text": "'100% eco-friendly', 'zero carbon' and 'completely sustainable' are claims no product can support. A specific, verified claim sounds smaller and more boring."},
+        {"label": "Borrowed certificates", "text": "A company-level ISO certificate is often displayed as if it certified the product. Check what the certificate actually covers."},
+        {"label": "One good attribute", "text": "A recycled-paper notebook shipped in plastic wrap is still mostly a paper and plastic product. Look at the whole picture, not one badge."},
+        {"label": "Offset arithmetic", "text": "'Carbon neutral' usually means offsets were purchased, not that emissions were avoided. Ask what was measured."},
+        {"label": "Vague naturalness", "text": "'Chemical-free' is meaningless: water is a chemical. Ask which ingredient was replaced and with what."},
+        {"label": "No evidence, no score", "text": "EcoFind gives zero points for unverifiable claims and marks unknown attributes as unknown rather than assuming the best."}
+      ]
+    }
+  ]
+}

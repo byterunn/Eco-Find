@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <title>body wash illustration</title>
+  <ellipse cx="80" cy="102" rx="36" ry="4" fill="#e0dace"/>
+  <g transform="translate(23 2) scale(1.14)" fill="#c5d2bc" stroke="#385344" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M21 48q-1-6 6-10l29-12q6-2 12 2l12 10q5 4 1 11L56 68q-6 5-13 1L23 59z M23 44l24 13q4 2 9-1l23-15"/>
+  </g>
+</svg>

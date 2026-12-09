@@ -1,0 +1,653 @@
+{
+  "products": [
+    {
+      "id": "beco-natural-dishwash-750",
+      "name": "Natural Dishwash Liquid, 750 ml",
+      "brand": "BECO",
+      "category": "household_cleaning",
+      "product_type": "plant-based dishwash liquid",
+      "swap_group": "dishwash",
+      "description": "A plant-based dishwashing liquid that BECO describes as gentle on hands with 0% residue. The listing states Ecocert-compliant ingredients and IFRA-compliant fragrance.",
+      "price_inr": 199,
+      "mrp_inr": null,
+      "price_note": "Listed price for the 750 ml bottle.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.letsbeco.com/products/natural-dishwashing-liquid-750-ml",
+      "retailer": "BECO official store",
+      "image_url": null,
+      "materials": [
+        [
+          "liquid",
+          "plant-based surfactants",
+          "verified"
+        ],
+        [
+          "bottle",
+          "plastic",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Volume": "750 ml",
+        "Form": "Liquid"
+      },
+      "packaging": {
+        "text": "Sold in a plastic bottle; the listing does not describe packaging material or recyclability.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "Ecocert-compliant ingredients",
+          "kind": "claim",
+          "scope": "ingredients",
+          "note": "Compliance of some ingredients is not the same as a certified product."
+        }
+      ],
+      "claims": [
+        "Plant-based formula",
+        "Ecocert-compliant ingredients"
+      ],
+      "attrs": {
+        "material_key": "plant_based_liquid",
+        "contains_plastic": true,
+        "reuse_class": "consumable_refill",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "cleaning",
+        "home",
+        "daily"
+      ],
+      "sources": [
+        {
+          "url": "https://www.letsbeco.com/products/natural-dishwashing-liquid-750-ml",
+          "label": "BECO product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "beco-laundry-top-load-1l",
+      "name": "Natural Laundry Cleaner Refill, Top Load, 1 L",
+      "brand": "BECO",
+      "category": "household_cleaning",
+      "product_type": "plant-based laundry liquid refill",
+      "swap_group": "laundry",
+      "description": "A plant-based liquid laundry detergent refill for top-load machines, built on five bio-enzymes and plant-derived surfactants, sold as a refill pack.",
+      "price_inr": 249,
+      "mrp_inr": null,
+      "price_note": "Listed price for the 1 litre refill.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.letsbeco.com/products/natural-laundry-cleaner-liquid-refill-top-load-1-litre",
+      "retailer": "BECO official store",
+      "image_url": null,
+      "materials": [
+        [
+          "liquid",
+          "plant-based surfactants with bio-enzymes",
+          "verified"
+        ],
+        [
+          "pouch",
+          "plastic refill pouch",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Volume": "1 L",
+        "Machine": "Top load"
+      },
+      "packaging": {
+        "text": "Supplied as a refill pack; the listing does not state the pouch material.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "Ecocert-compliant ingredients",
+          "kind": "claim",
+          "scope": "ingredients",
+          "note": "Compliance of some ingredients is not a product certification."
+        }
+      ],
+      "claims": [
+        "Plant-based formula",
+        "Refill pack"
+      ],
+      "attrs": {
+        "material_key": "plant_based_liquid",
+        "contains_plastic": true,
+        "reuse_class": "refill_system",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "tags": [
+        "laundry",
+        "cleaning",
+        "home",
+        "refill",
+        "daily"
+      ],
+      "sources": [
+        {
+          "url": "https://www.letsbeco.com/products/natural-laundry-cleaner-liquid-refill-top-load-1-litre",
+          "label": "BECO product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "beco-laundry-front-load-1l",
+      "name": "Natural Laundry Cleaner Refill, Front Load, 1 L",
+      "brand": "BECO",
+      "category": "household_cleaning",
+      "product_type": "plant-based laundry liquid refill",
+      "swap_group": "laundry",
+      "description": "The front-load version of BECO's plant-based laundry liquid, sold as a 1 litre refill pack to go into an existing bottle.",
+      "price_inr": 259,
+      "mrp_inr": null,
+      "price_note": "Listed price for the 1 litre refill.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.letsbeco.com/products/natural-laundry-cleaner-liquid-refill-front-load-1-litre",
+      "retailer": "BECO official store",
+      "image_url": null,
+      "materials": [
+        [
+          "liquid",
+          "plant-based surfactants with bio-enzymes",
+          "verified"
+        ],
+        [
+          "pouch",
+          "plastic refill pouch",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Volume": "1 L",
+        "Machine": "Front load"
+      },
+      "packaging": {
+        "text": "Supplied as a refill pack; the listing does not state the pouch material.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "Ecocert-compliant ingredients",
+          "kind": "claim",
+          "scope": "ingredients",
+          "note": "Compliance of some ingredients is not a product certification."
+        }
+      ],
+      "claims": [
+        "Plant-based formula",
+        "Refill pack"
+      ],
+      "attrs": {
+        "material_key": "plant_based_liquid",
+        "contains_plastic": true,
+        "reuse_class": "refill_system",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "tags": [
+        "laundry",
+        "cleaning",
+        "home",
+        "refill"
+      ],
+      "sources": [
+        {
+          "url": "https://www.letsbeco.com/products/natural-laundry-cleaner-liquid-refill-front-load-1-litre",
+          "label": "BECO product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/beco-laundry-front-load-1l.png"
+    },
+    {
+      "id": "beco-laundry-top-load-2l",
+      "name": "Natural Laundry Cleaner Refill, Top Load, 2 L",
+      "brand": "BECO",
+      "category": "household_cleaning",
+      "product_type": "plant-based laundry liquid refill",
+      "swap_group": "laundry",
+      "description": "A larger 2 litre top-load laundry refill, sold at a lower cost per litre than the 1 litre pack.",
+      "price_inr": 399,
+      "mrp_inr": null,
+      "price_note": "Listed price for the 2 litre refill.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.letsbeco.com/products/natural-laundry-cleaner-liquid-refill-top-load-2000-ml",
+      "retailer": "BECO official store",
+      "image_url": null,
+      "materials": [
+        [
+          "liquid",
+          "plant-based surfactants with bio-enzymes",
+          "verified"
+        ],
+        [
+          "pouch",
+          "plastic refill pouch",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Volume": "2 L",
+        "Machine": "Top load"
+      },
+      "packaging": {
+        "text": "Supplied as a refill pack; the listing does not state the pouch material.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "Ecocert-compliant ingredients",
+          "kind": "claim",
+          "scope": "ingredients",
+          "note": "Compliance of some ingredients is not a product certification."
+        }
+      ],
+      "claims": [
+        "Plant-based formula",
+        "Refill pack"
+      ],
+      "attrs": {
+        "material_key": "plant_based_liquid",
+        "contains_plastic": true,
+        "reuse_class": "refill_system",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "tags": [
+        "laundry",
+        "cleaning",
+        "home",
+        "refill",
+        "family"
+      ],
+      "sources": [
+        {
+          "url": "https://www.letsbeco.com/products/natural-laundry-cleaner-liquid-refill-top-load-2000-ml",
+          "label": "BECO product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/beco-laundry-top-load-2l.jpg"
+    },
+    {
+      "id": "borngood-plant-based-dishwash-gel",
+      "name": "Plant-Based Dishwash Gel",
+      "brand": "Born Good",
+      "category": "household_cleaning",
+      "product_type": "plant-based dishwash gel",
+      "swap_group": "dishwash",
+      "description": "A concentrated plant-based dishwashing gel made with coconut-derived surfactants, citric acid and vegetable glycerine, sold in bottles and refills.",
+      "price_inr": 419,
+      "mrp_inr": 899,
+      "price_note": "Listed sale price for the 500 ml bottle x 2 pack.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.borngood.in/products/dishwash-gel-born-good",
+      "retailer": "Born Good official store",
+      "image_url": null,
+      "materials": [
+        [
+          "gel",
+          "plant-based surfactants, citric acid, vegetable glycerine",
+          "verified"
+        ],
+        [
+          "bottle",
+          "plastic",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Pack": "500 ml x 2",
+        "Also sold": "1 L refill, 3 L can, 5 L can"
+      },
+      "packaging": {
+        "text": "Plastic bottles and refill cans; the listing does not state recyclability.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Plant-based",
+        "Safe for skin"
+      ],
+      "attrs": {
+        "material_key": "plant_based_liquid",
+        "contains_plastic": true,
+        "reuse_class": "consumable_refill",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "cleaning",
+        "home",
+        "daily"
+      ],
+      "sources": [
+        {
+          "url": "https://www.borngood.in/products/dishwash-gel-born-good",
+          "label": "Born Good product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/borngood-plant-based-dishwash-gel.jpg"
+    },
+    {
+      "id": "bare-necessities-handwash-powder",
+      "name": "Stir It Up Refillable Powder-to-Liquid Hand Wash Concentrate",
+      "brand": "Bare Necessities",
+      "category": "household_cleaning",
+      "product_type": "powder hand wash concentrate",
+      "swap_group": "hand_wash",
+      "description": "A powder hand wash concentrate that the buyer mixes with water at home, sold with or without a glass bottle. The seller states it is powered by reetha (soapberry) extract and is sulphate-free.",
+      "price_inr": 650,
+      "mrp_inr": null,
+      "price_note": "Listed price for the refill pack with glass bottle.",
+      "availability": "in_stock",
+      "purchase_url": "https://barenecessities.in/products/handwash-powder-zerowaste-refill-packs",
+      "retailer": "Bare Necessities official store",
+      "image_url": null,
+      "materials": [
+        [
+          "concentrate",
+          "plant-based powder with reetha extract",
+          "verified"
+        ],
+        [
+          "bottle (included option)",
+          "glass",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Form": "Powder concentrate",
+        "Options": "With glass bottle, refill x 1, refill x 2"
+      },
+      "packaging": {
+        "text": "Sold as a refill pack, optionally with a reusable glass bottle; the refill sachet material is not stated.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Sulphate-free",
+        "Refillable"
+      ],
+      "attrs": {
+        "material_key": "powder_concentrate",
+        "contains_plastic": "unknown",
+        "reuse_class": "refill_system",
+        "eol": "unknown",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "cleaning",
+        "home",
+        "refill",
+        "hand wash"
+      ],
+      "sources": [
+        {
+          "url": "https://barenecessities.in/products/handwash-powder-zerowaste-refill-packs",
+          "label": "Bare Necessities product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/bare-necessities-handwash-powder.jpg"
+    },
+    {
+      "id": "rusticart-organic-bio-laundry-1100",
+      "name": "Organic Bio-Liquid Laundry, 1100 ml (Lemon & Soapnut)",
+      "brand": "Rustic Art",
+      "category": "household_cleaning",
+      "product_type": "plant-based laundry liquid",
+      "swap_group": "laundry",
+      "description": "A plant-based liquid laundry detergent made with soapnut extract, coconut and karanja oils and lemon, marketed as suitable for front load, top load and hand wash.",
+      "price_inr": 690,
+      "mrp_inr": null,
+      "price_note": "Listed price for the 1100 ml bottle.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.rusticart.in/products/rustic-art-organic-bio-liquid-laundry-1100ml",
+      "retailer": "Rustic Art official store",
+      "image_url": null,
+      "materials": [
+        [
+          "liquid",
+          "soapnut extract with coconut and karanja oils",
+          "verified"
+        ],
+        [
+          "bottle",
+          "plastic",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Volume": "1100 ml",
+        "Machine": "Front load, top load, hand wash"
+      },
+      "packaging": {
+        "text": "Sold in a plastic bottle; the listing does not state recyclability.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Soapnut based",
+        "Suitable for baby clothes"
+      ],
+      "attrs": {
+        "material_key": "plant_based_liquid",
+        "contains_plastic": true,
+        "reuse_class": "consumable_refill",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "tags": [
+        "laundry",
+        "cleaning",
+        "home",
+        "baby"
+      ],
+      "sources": [
+        {
+          "url": "https://www.rusticart.in/products/rustic-art-organic-bio-liquid-laundry-1100ml",
+          "label": "Rustic Art product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "happi-planet-handwash-refill-1l",
+      "name": "Natural Liquid Handwash Refill, 1 L",
+      "brand": "Happi Planet",
+      "category": "household_cleaning",
+      "product_type": "plant-based hand wash refill",
+      "swap_group": "hand_wash",
+      "description": "A plant-based liquid hand wash refill pack. The seller states the pack uses recyclable paper packaging and the bottle (where supplied) is made from 100% recycled plastic.",
+      "price_inr": 299,
+      "mrp_inr": 299,
+      "price_note": "Listed MRP for the 1 litre pack.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.happi-planet.com/products/natural-chemical-free-liquid-handwash",
+      "retailer": "Happi Planet official store",
+      "image_url": null,
+      "materials": [
+        [
+          "liquid",
+          "plant-based hand wash formulation",
+          "verified"
+        ],
+        [
+          "bottle",
+          "100% recycled plastic (seller statement)",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Volume": "1 L",
+        "Pack": "Refill"
+      },
+      "packaging": {
+        "text": "Seller states 100% recyclable paper outer packaging and a bottle made from 100% recycled plastic.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "SLES-free",
+        "pH balanced",
+        "Recycled plastic bottle"
+      ],
+      "attrs": {
+        "material_key": "plant_based_liquid",
+        "contains_plastic": true,
+        "reuse_class": "refill_system",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic_free_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "cleaning",
+        "hand wash",
+        "refill",
+        "home"
+      ],
+      "sources": [
+        {
+          "url": "https://www.happi-planet.com/products/natural-chemical-free-liquid-handwash",
+          "label": "Happi Planet product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "ekam-zerodor-handwash-400",
+      "name": "Zerodor CARE Natural Hand Wash Liquid, 400 ml",
+      "brand": "Ekam Eco Solutions",
+      "category": "household_cleaning",
+      "product_type": "plant-based hand wash",
+      "swap_group": "hand_wash",
+      "description": "A plant-based hand wash liquid that the seller describes as non-toxic, biodegradable and safe for children and pets, sold in a 400 ml bottle.",
+      "price_inr": 169,
+      "mrp_inr": 249,
+      "price_note": "Listed sale price for the 400 ml bottle.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.shop.ekameco.com/product-page/natural-hand-wash-liquid",
+      "retailer": "Ekam Eco Solutions official store",
+      "image_url": null,
+      "materials": [
+        [
+          "liquid",
+          "plant-based hand wash formulation",
+          "verified"
+        ],
+        [
+          "bottle",
+          "plastic",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Volume": "400 ml",
+        "SKU": "CARE-HANDWASH"
+      },
+      "packaging": {
+        "text": "Sold in a plastic bottle; the listing does not state recyclability.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Biodegradable",
+        "Pet-safe",
+        "Baby-safe"
+      ],
+      "attrs": {
+        "material_key": "plant_based_liquid",
+        "contains_plastic": true,
+        "reuse_class": "consumable_refill",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "cleaning",
+        "hand wash",
+        "family",
+        "budget"
+      ],
+      "sources": [
+        {
+          "url": "https://www.shop.ekameco.com/product-page/natural-hand-wash-liquid",
+          "label": "Ekam Eco Solutions product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/ekam-zerodor-handwash-400.png"
+    },
+    {
+      "id": "divya-recycled-bin-liners",
+      "brand": "Divya Plastics",
+      "name": "Recycled plastic garbage bags",
+      "category": "household_cleaning",
+      "product_type": "recycled plastic bin liners",
+      "swap_group": "bin_liner",
+      "description": "Bin liners made with 90% recycled linear low-density material according to the supplier. The liner still becomes waste after collection.",
+      "availability": "unknown",
+      "price_inr": null,
+      "price_note": "Request the pack size and price from the supplier.",
+      "purchase_url": "https://www.tradeindia.com/products/plastic-garbage-bag-1479834.html",
+      "retailer": "Divya Plastics on TradeIndia",
+      "materials": [
+        [
+          "liner",
+          "90% recycled linear low-density material",
+          "verified"
+        ]
+      ],
+      "packaging": {
+        "status": "unknown",
+        "text": "The supplier describes the bags as flat-packed."
+      },
+      "certifications": [],
+      "attrs": {
+        "material_key": "recycled_plastic",
+        "contains_plastic": true,
+        "reuse_class": "single_use",
+        "eol": "not_readily_recyclable",
+        "packaging_class": "unknown"
+      },
+      "sources": [
+        {
+          "url": "https://www.tradeindia.com/products/plastic-garbage-bag-1479834.html",
+          "label": "Supplier product listing",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "verified_on": "2026-12-09",
+      "verification": "listing"
+    }
+  ]
+}

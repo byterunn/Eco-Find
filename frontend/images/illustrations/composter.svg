@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <title>composter illustration</title>
+  <ellipse cx="80" cy="102" rx="36" ry="4" fill="#e0dace"/>
+  <g transform="translate(23 2) scale(1.14)" fill="#c5d2bc" stroke="#385344" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M24 34q26-18 52 0z M23 38h54l-3 13q-24 8-48 0z M26 54q25 8 48 0l-3 13q-21 7-42 0z M30 70q20 6 40 0l-5 12H35z M46 23q4-9 9 0"/>
+  </g>
+</svg>

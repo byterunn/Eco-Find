@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <title>period care illustration</title>
+  <ellipse cx="80" cy="102" rx="36" ry="4" fill="#e0dace"/>
+  <g transform="translate(23 2) scale(1.14)" fill="#c5d2bc" stroke="#385344" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M29 26q20-8 42 0l-2 8q-3 25-15 31v13q-4 6-8 0V65Q32 58 30 34z M30 32q19 6 40 0 M43 52l4 7"/>
+  </g>
+</svg>

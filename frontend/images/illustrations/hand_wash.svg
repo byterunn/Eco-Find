@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <title>hand wash illustration</title>
+  <ellipse cx="80" cy="102" rx="36" ry="4" fill="#e0dace"/>
+  <g transform="translate(23 2) scale(1.14)" fill="#c5d2bc" stroke="#385344" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M33 45q0-8 11-9h12q11 1 11 9v32q0 5-6 5H39q-6 0-6-5z M45 35V24h9v11 M40 24v-5h25l5 5 M35 53h30v15H35z"/>
+  </g>
+</svg>

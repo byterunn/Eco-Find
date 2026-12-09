@@ -1,0 +1,636 @@
+{
+  "meta": {
+    "note": "Baselines are generic CONVENTIONAL PRODUCT TYPES used as the 'before' side of EcoSwap. They are not specific products: they have no brand, price or purchase link. Their attributes describe the typical form of the product type and are scored with the same Eco Score rules, so comparisons are like-for-like. The price side of an EcoSwap therefore compares the alternative's real price with the typical price of the conventional item, which the app states explicitly."
+  },
+  "baselines": [
+    {
+      "id": "base-pet-water-bottle",
+      "name": "Single-use PET bottled water",
+      "swap_group": "water_bottle",
+      "category": "drinkware",
+      "keywords": "plastic bottle disposable water bottle packaged drinking water pet bisleri mineral water single use bottle",
+      "description": "A disposable PET plastic bottle of packaged drinking water, used once and discarded.",
+      "typical_price_inr": 20,
+      "materials": [
+        [
+          "bottle",
+          "PET plastic",
+          "typical"
+        ],
+        [
+          "cap",
+          "HDPE/PP plastic",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "single_use",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-plastic-straw",
+      "name": "Single-use plastic straw",
+      "swap_group": "straw",
+      "category": "kitchen_dining",
+      "keywords": "plastic straw disposable straw drinking straw",
+      "description": "A polypropylene drinking straw used once.",
+      "typical_price_inr": 1,
+      "materials": [
+        [
+          "straw",
+          "polypropylene plastic",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "single_use",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-plastic-cutlery",
+      "name": "Disposable plastic cutlery",
+      "swap_group": "cutlery",
+      "category": "kitchen_dining",
+      "keywords": "plastic spoon plastic fork disposable cutlery takeaway cutlery",
+      "description": "Single-use plastic spoons, forks and spatulas from takeaway orders.",
+      "typical_price_inr": 3,
+      "materials": [
+        [
+          "cutlery",
+          "polystyrene or polypropylene plastic",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "single_use",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-nonstick-pan",
+      "name": "Coated non-stick tawa / pan",
+      "swap_group": "cookware",
+      "category": "kitchen_dining",
+      "keywords": "non stick pan nonstick tawa teflon coated pan aluminium non-stick dosa tawa",
+      "description": "An aluminium tawa with a synthetic non-stick coating, which wears off after a few years and then cannot be recoated at home.",
+      "typical_price_inr": 799,
+      "materials": [
+        [
+          "body",
+          "aluminium",
+          "typical"
+        ],
+        [
+          "coating",
+          "synthetic non-stick coating",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "coated_aluminium",
+        "contains_plastic": true,
+        "reuse_class": "reusable_long",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": 12
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-plastic-lunch-box",
+      "name": "Plastic lunch box / takeaway container",
+      "swap_group": "lunch_box",
+      "category": "food_storage",
+      "keywords": "plastic lunch box plastic tiffin takeaway container plastic container",
+      "description": "A thin plastic food container, often reused a few times and then discarded.",
+      "typical_price_inr": 250,
+      "materials": [
+        [
+          "container",
+          "polypropylene plastic",
+          "typical"
+        ],
+        [
+          "lid",
+          "polypropylene plastic",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "reusable_months",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-cling-film",
+      "name": "Cling film (single-use plastic wrap)",
+      "swap_group": "food_wrap",
+      "category": "food_storage",
+      "keywords": "cling film cling wrap plastic wrap ziplock plastic bag food wrap",
+      "description": "A roll of single-use plastic film for covering food, used once per covering.",
+      "typical_price_inr": 120,
+      "materials": [
+        [
+          "film",
+          "low-density polyethylene",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "single_use",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-plastic-toothbrush",
+      "name": "Conventional plastic toothbrush",
+      "swap_group": "toothbrush",
+      "category": "personal_care",
+      "keywords": "plastic toothbrush nylon bristles oral care toothbrush",
+      "description": "A toothbrush with a moulded plastic handle and nylon bristles, replaced every few months.",
+      "typical_price_inr": 40,
+      "materials": [
+        [
+          "handle",
+          "polypropylene plastic",
+          "typical"
+        ],
+        [
+          "bristles",
+          "nylon",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-bottled-shampoo",
+      "name": "Bottled liquid shampoo",
+      "swap_group": "shampoo",
+      "category": "personal_care",
+      "keywords": "shampoo bottle liquid shampoo hair wash plastic bottle",
+      "description": "Liquid shampoo in a single-use plastic bottle, mostly water by weight.",
+      "typical_price_inr": 300,
+      "materials": [
+        [
+          "bottle",
+          "HDPE plastic",
+          "typical"
+        ],
+        [
+          "liquid",
+          "surfactant solution",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-bottled-body-wash",
+      "name": "Bottled shower gel / body wash",
+      "swap_group": "body_wash",
+      "category": "personal_care",
+      "keywords": "body wash shower gel liquid soap plastic bottle bath",
+      "description": "A liquid body wash in a single-use plastic bottle, mostly water and surfactant.",
+      "typical_price_inr": 250,
+      "materials": [
+        [
+          "bottle",
+          "PET plastic",
+          "typical"
+        ],
+        [
+          "liquid",
+          "surfactant solution",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-disposable-pads",
+      "name": "Disposable sanitary pads",
+      "swap_group": "period_care",
+      "category": "personal_care",
+      "keywords": "sanitary pads disposable pads period pads menstrual products",
+      "description": "Single-use sanitary pads with plastic backsheets, used for a few hours and discarded.",
+      "typical_price_inr": 120,
+      "materials": [
+        [
+          "pad",
+          "pulp, superabsorbent polymer and plastic film",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "single_use",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-bottled-handwash",
+      "name": "Bottled liquid hand wash",
+      "swap_group": "hand_wash",
+      "category": "household_cleaning",
+      "keywords": "hand wash handwash liquid soap plastic bottle hand soap",
+      "description": "A ready-to-use liquid hand wash in a plastic bottle, mostly water by weight.",
+      "typical_price_inr": 150,
+      "materials": [
+        [
+          "bottle",
+          "PET plastic",
+          "typical"
+        ],
+        [
+          "liquid",
+          "surfactant solution",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-dishwash-liquid",
+      "name": "Conventional dishwash liquid",
+      "swap_group": "dishwash",
+      "category": "household_cleaning",
+      "keywords": "dishwash liquid dish soap vessel cleaner plastic bottle",
+      "description": "A petroleum-surfactant dishwashing liquid in a plastic bottle.",
+      "typical_price_inr": 120,
+      "materials": [
+        [
+          "bottle",
+          "PET plastic",
+          "typical"
+        ],
+        [
+          "liquid",
+          "synthetic surfactant solution",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-laundry-detergent",
+      "name": "Conventional laundry detergent",
+      "swap_group": "laundry",
+      "category": "household_cleaning",
+      "keywords": "laundry detergent washing powder washing liquid detergent",
+      "description": "A conventional synthetic laundry detergent, sold in a plastic bottle or pouch.",
+      "typical_price_inr": 220,
+      "materials": [
+        [
+          "container",
+          "plastic bottle or pouch",
+          "typical"
+        ],
+        [
+          "product",
+          "synthetic detergent",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "plastic",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-single-use-carry-bag",
+      "name": "Single-use plastic carry bag",
+      "swap_group": "shopping_bag",
+      "category": "bags",
+      "keywords": "plastic carry bag polythene bag single use bag grocery bag",
+      "description": "A thin single-use plastic carry bag handed out at shops.",
+      "typical_price_inr": 3,
+      "materials": [
+        [
+          "bag",
+          "high-density polyethylene",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "single_use",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-induction-ceiling-fan",
+      "name": "Conventional induction-motor ceiling fan",
+      "swap_group": "ceiling_fan",
+      "category": "energy",
+      "keywords": "ceiling fan induction motor fan 70 watt fan conventional fan",
+      "description": "A standard 1200 mm ceiling fan with an induction motor, typically drawing about 70-75 W.",
+      "typical_price_inr": 1800,
+      "materials": [
+        [
+          "motor",
+          "induction motor with copper windings",
+          "typical"
+        ],
+        [
+          "blades",
+          "sheet metal or plastic",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "electronics",
+        "contains_plastic": true,
+        "reuse_class": "durable_appliance",
+        "eol": "e_waste_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": 12
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-incandescent-bulb",
+      "name": "Incandescent bulb",
+      "swap_group": "lighting",
+      "category": "energy",
+      "keywords": "incandescent bulb filament bulb 60 watt bulb ordinary bulb",
+      "description": "A filament bulb that turns most of its electricity into heat rather than light.",
+      "typical_price_inr": 25,
+      "materials": [
+        [
+          "bulb",
+          "glass with tungsten filament",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "glass",
+        "contains_plastic": false,
+        "reuse_class": "consumable",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "paper_recyclable",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-virgin-paper-notebook",
+      "name": "Notebook made from virgin paper",
+      "swap_group": "notebook",
+      "category": "stationery",
+      "keywords": "notebook paper notebook virgin paper ruled notebook",
+      "description": "A standard ruled notebook made from virgin pulp paper.",
+      "typical_price_inr": 50,
+      "materials": [
+        [
+          "pages",
+          "virgin wood-pulp paper",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "paper",
+        "contains_plastic": false,
+        "reuse_class": "consumable",
+        "eol": "recyclable_paper",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-wood-pencil",
+      "name": "Conventional painted wooden pencil",
+      "swap_group": "pencil",
+      "category": "stationery",
+      "keywords": "pencil wooden pencil graphite pencil school pencil",
+      "description": "A painted wooden pencil made from a single piece of wood and used once.",
+      "typical_price_inr": 8,
+      "materials": [
+        [
+          "barrel",
+          "painted wood",
+          "typical"
+        ],
+        [
+          "core",
+          "graphite",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "unknown",
+        "contains_plastic": "unknown",
+        "reuse_class": "consumable",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-conventional-tshirt",
+      "name": "Conventional cotton t-shirt",
+      "swap_group": "tshirt",
+      "category": "clothing",
+      "keywords": "cotton t shirt fast fashion tshirt clothing",
+      "description": "A mass-market cotton t-shirt, usually made from conventionally grown cotton and often discarded within a few years.",
+      "typical_price_inr": 600,
+      "materials": [
+        [
+          "fabric",
+          "conventionally grown cotton",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "cotton",
+        "contains_plastic": false,
+        "reuse_class": "reusable_long",
+        "eol": "textile_reuse",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-plastic-food-container",
+      "name": "Plastic takeaway food container",
+      "swap_group": "food_container",
+      "category": "food_storage",
+      "keywords": "plastic container takeaway box food container storage box plastic",
+      "description": "A thin plastic container from a takeaway order, reused a few times and then discarded.",
+      "typical_price_inr": 60,
+      "materials": [
+        [
+          "container",
+          "polypropylene plastic",
+          "typical"
+        ],
+        [
+          "lid",
+          "polypropylene plastic",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "reusable_months",
+        "eol": "recyclable_plastic_limited",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-disposable-pen",
+      "name": "Disposable plastic pen",
+      "swap_group": "pen",
+      "category": "stationery",
+      "keywords": "plastic pen disposable ballpoint pen",
+      "description": "A conventional plastic pen with a fixed ink cartridge. The whole pen is discarded when its ink runs out.",
+      "typical_price_inr": null,
+      "materials": [
+        [
+          "barrel",
+          "virgin plastic",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "fixed_cartridge": true,
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "not_readily_recyclable",
+        "packaging_class": "unknown"
+      },
+      "certifications": []
+    },
+    {
+      "id": "base-virgin-bin-liner",
+      "name": "Virgin plastic garbage bag",
+      "category": "household_cleaning",
+      "swap_group": "bin_liner",
+      "description": "A single-use plastic liner for collecting household rubbish.",
+      "typical_price_inr": null,
+      "keywords": "garbage bags trash bags bin liners",
+      "materials": [
+        [
+          "liner",
+          "virgin plastic",
+          "typical"
+        ]
+      ],
+      "attrs": {
+        "material_key": "virgin_plastic",
+        "contains_plastic": true,
+        "reuse_class": "single_use",
+        "eol": "not_readily_recyclable",
+        "packaging_class": "unknown"
+      },
+      "certifications": []
+    }
+  ]
+}

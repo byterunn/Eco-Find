@@ -1,0 +1,358 @@
+{
+  "products": [
+    {
+      "id": "geosmin-jute-cotton-shopping-bag",
+      "name": "Foldable and Reusable Jute Cotton Shopping Bag",
+      "brand": "Geosmin",
+      "category": "bags",
+      "product_type": "jute and cotton shopping bag",
+      "swap_group": "shopping_bag",
+      "description": "A foldable jute and cotton shopping bag made by artisans in Karnataka, sized 35 x 28 x 14 cm. It folds into a compact zipped shape with an inner pocket.",
+      "price_inr": 249,
+      "mrp_inr": null,
+      "price_note": "Listed price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://geosmin.in/product/foldable-and-reusable-jute-cotton-shopping-bag",
+      "retailer": "Geosmin official store",
+      "image_url": null,
+      "materials": [
+        [
+          "bag body",
+          "jute and cotton fabric",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Dimensions": "35 x 28 x 14 cm",
+        "Made by": "Artisans of Karnataka",
+        "Care": "Hang dry, wash regularly"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Foldable",
+        "Reusable"
+      ],
+      "attrs": {
+        "material_key": "jute",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "shopping",
+        "grocery",
+        "everyday",
+        "travel",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://geosmin.in/product/foldable-and-reusable-jute-cotton-shopping-bag",
+          "label": "Geosmin product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/geosmin-jute-cotton-shopping-bag.webp"
+    },
+    {
+      "id": "dailydump-sensible-kora-bags-10",
+      "name": "Sensible Kora Bags, set of 10 reusable cloth bags",
+      "brand": "Daily Dump",
+      "category": "bags",
+      "product_type": "cotton produce and shopping bags",
+      "swap_group": "shopping_bag",
+      "description": "A set of ten kora cotton bags for grocery and vegetable shopping, sold in small, large or mixed sizes. The seller describes them as washable and reusable.",
+      "price_inr": 500,
+      "mrp_inr": null,
+      "price_note": "Listed price for the set of 10 large bags.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.dailydump.org/products/sensible-kora-bags-shopping",
+      "retailer": "Daily Dump official store",
+      "image_url": null,
+      "materials": [
+        [
+          "bags",
+          "kora cotton",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Contents": "Set of 10 cotton bags",
+        "Dimensions": "Large 10.5 x 7.5 inch; small 5 x 4.5 inch"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Washable",
+        "Reusable"
+      ],
+      "attrs": {
+        "material_key": "cotton",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "shopping",
+        "grocery",
+        "kitchen",
+        "family",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dailydump.org/products/sensible-kora-bags-shopping",
+          "label": "Daily Dump product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "tgl-premium-jute-tote",
+      "name": "Premium Jute Tote Bag",
+      "brand": "The Good Life Company (TGL Co.)",
+      "category": "bags",
+      "product_type": "jute tote bag",
+      "swap_group": "shopping_bag",
+      "description": "A jute tote bag sold by TGL Co. as a reusable shopping bag for everyday carrying.",
+      "price_inr": 200,
+      "mrp_inr": 200,
+      "price_note": "Listed MRP on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.tglcompany.com/products/jute-bag",
+      "retailer": "TGL Co. official store",
+      "image_url": null,
+      "materials": [
+        [
+          "bag body",
+          "jute",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Material": "Jute"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Reusable"
+      ],
+      "attrs": {
+        "material_key": "jute",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "shopping",
+        "gifting",
+        "everyday",
+        "budget"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tglcompany.com/products/jute-bag",
+          "label": "TGL Co. product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "ecocarry-cotton-tote-12x14",
+      "name": "Plain 12x14 Inch Cotton Tote Bag, 150 GSM",
+      "brand": "EcoCarry",
+      "category": "bags",
+      "product_type": "cotton tote bag",
+      "swap_group": "shopping_bag",
+      "description": "A plain 12 x 14 inch tote made from 100% cotton at 150 GSM with a 23 inch handle, sold in bulk packs. It is also offered with custom printing.",
+      "price_inr": 43,
+      "mrp_inr": null,
+      "price_note": "Listed price for a single plain bag (bulk pricing applies for larger quantities).",
+      "availability": "in_stock",
+      "purchase_url": "https://ecocarry.co/products/12x14-cotton-canvas-tote-bag",
+      "retailer": "EcoCarry official store",
+      "image_url": null,
+      "materials": [
+        [
+          "bag body",
+          "100% cotton, 150 GSM",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Size": "12 x 14 inch",
+        "Fabric": "150 GSM cotton",
+        "Handle": "23 inch"
+      },
+      "packaging": {
+        "text": "Ships in 10-12 working days; packaging material not described.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "100% cotton",
+        "Reusable"
+      ],
+      "attrs": {
+        "material_key": "cotton",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "shopping",
+        "bulk",
+        "budget",
+        "gifting",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://ecocarry.co/products/12x14-cotton-canvas-tote-bag",
+          "label": "EcoCarry product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "pashoopakshee-earth-bag",
+      "name": "Earth Bag - Reusable Cotton Bag",
+      "brand": "PashooPakshee",
+      "category": "bags",
+      "product_type": "cotton shopping bag",
+      "swap_group": "shopping_bag",
+      "description": "A collapsible cotton bag (41 x 36 cm) printed at a community centre near Panna National Park and stitched at Kanha. It folds into a pouch for carrying.",
+      "price_inr": 555,
+      "mrp_inr": null,
+      "price_note": "Listed price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.pashoopakshee.com/product-page/earth-bag",
+      "retailer": "PashooPakshee official store",
+      "image_url": null,
+      "materials": [
+        [
+          "bag body",
+          "cotton",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Dimensions": "41 x 36 cm (collapsed dia. 15 cm)",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Reusable",
+        "Community-made"
+      ],
+      "attrs": {
+        "material_key": "cotton",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "shopping",
+        "gifting",
+        "wildlife",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://www.pashoopakshee.com/product-page/earth-bag",
+          "label": "PashooPakshee product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/pashoopakshee-earth-bag.jpg"
+    },
+    {
+      "id": "indiahandmade-jute-tote",
+      "name": "Handcrafted Jute Tote Bag",
+      "brand": "India Handmade",
+      "category": "bags",
+      "product_type": "jute tote bag",
+      "swap_group": "shopping_bag",
+      "description": "A handcrafted jute tote bag from Rishikesh Natural Fiber Handicrafts, described as strong enough for heavy vegetables, milk cartons and bulk items.",
+      "price_inr": 300,
+      "mrp_inr": 350,
+      "price_note": "Listed sale price on the marketplace.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.indiahandmade.com/buy-handcrafted-jute-tote-bag-online.html",
+      "retailer": "India Handmade",
+      "image_url": null,
+      "materials": [
+        [
+          "bag body",
+          "jute",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "SKU": "Utt234106",
+        "Sold by": "Rishikesh Natural Fiber Handicrafts"
+      },
+      "packaging": {
+        "text": "Not described in the listing.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Handcrafted",
+        "Strong for heavy groceries"
+      ],
+      "attrs": {
+        "material_key": "jute",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "shopping",
+        "grocery",
+        "handicraft",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://www.indiahandmade.com/buy-handcrafted-jute-tote-bag-online.html",
+          "label": "India Handmade product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/indiahandmade-jute-tote.png"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "products": [
+    {
+      "id": "brownliving-earth-friendly-everyday-tee",
+      "name": "Earth-Friendly Everyday Tee (organic cotton)",
+      "brand": "ALL NICE THINGS",
+      "category": "clothing",
+      "product_type": "organic cotton t-shirt",
+      "swap_group": "tshirt",
+      "description": "A unisex everyday t-shirt made from organic cotton by ALL NICE THINGS, sold through Brown Living in several prints and sizes S to XXL.",
+      "price_inr": 799,
+      "mrp_inr": null,
+      "price_note": "Listed price on the retailer (Brown Living).",
+      "availability": "in_stock",
+      "purchase_url": "https://brownliving.in/products/earth-friendly-everyday-tee-1",
+      "retailer": "Brown Living",
+      "image_url": null,
+      "materials": [
+        [
+          "fabric",
+          "organic cotton",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Sizes": "S to XXL",
+        "Fit": "Unisex",
+        "SKU": "ANTEFETWESLFS"
+      },
+      "packaging": {
+        "text": "Not described in the listing.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Organic cotton"
+      ],
+      "attrs": {
+        "material_key": "organic_cotton",
+        "contains_plastic": false,
+        "reuse_class": "reusable_long",
+        "eol": "textile_reuse",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "clothing",
+        "everyday",
+        "college",
+        "office",
+        "gifting"
+      ],
+      "sources": [
+        {
+          "url": "https://brownliving.in/products/earth-friendly-everyday-tee-1",
+          "label": "Brown Living product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "brownliving-eka-unisex-tee",
+      "name": "Eka Unisex T-Shirt (organic cotton)",
+      "brand": "Jiwya",
+      "category": "clothing",
+      "product_type": "organic cotton t-shirt",
+      "swap_group": "tshirt",
+      "description": "A minimal unisex t-shirt in organic cotton by Jiwya, sold through Brown Living in sizes XS to 2XL as slow-fashion everyday wear.",
+      "price_inr": 5200,
+      "mrp_inr": null,
+      "price_note": "Listed price on the retailer (Brown Living).",
+      "availability": "in_stock",
+      "purchase_url": "https://brownliving.in/products/eka-unisex-t-shirt",
+      "retailer": "Brown Living",
+      "image_url": null,
+      "materials": [
+        [
+          "fabric",
+          "organic cotton",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Sizes": "XS to 2XL",
+        "Fit": "Unisex"
+      },
+      "packaging": {
+        "text": "Not described in the listing.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Organic cotton"
+      ],
+      "attrs": {
+        "material_key": "organic_cotton",
+        "contains_plastic": false,
+        "reuse_class": "reusable_long",
+        "eol": "textile_reuse",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "clothing",
+        "everyday",
+        "premium",
+        "gifting"
+      ],
+      "sources": [
+        {
+          "url": "https://brownliving.in/products/eka-unisex-t-shirt",
+          "label": "Brown Living product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "roarforgood-tree-print-tee",
+      "name": "Organic Cotton Tree Print T-Shirt",
+      "brand": "Roar For Good",
+      "category": "clothing",
+      "product_type": "organic cotton t-shirt",
+      "swap_group": "tshirt",
+      "description": "A regular-fit t-shirt in organic cotton with a tree print, from a brand whose collection is presented as GOTS certified.",
+      "price_inr": 899,
+      "mrp_inr": null,
+      "price_note": "Listed price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.roarforgood.in/products/unisex-regular-fit-organic-cotton-tree-printed-t-shirt",
+      "retailer": "Roar For Good official store",
+      "image_url": null,
+      "materials": [
+        [
+          "fabric",
+          "organic cotton",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Fit": "Unisex regular fit",
+        "Print": "Tree print"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "GOTS certified organic cotton (brand statement)",
+          "kind": "third_party_product",
+          "scope": "textile",
+          "note": "The brand presents its organic cotton collection as GOTS certified."
+        }
+      ],
+      "claims": [
+        "Organic cotton"
+      ],
+      "attrs": {
+        "material_key": "organic_cotton",
+        "contains_plastic": false,
+        "reuse_class": "reusable_long",
+        "eol": "textile_reuse",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "clothing",
+        "everyday",
+        "college",
+        "gifting"
+      ],
+      "sources": [
+        {
+          "url": "https://www.roarforgood.in/products/unisex-regular-fit-organic-cotton-tree-printed-t-shirt",
+          "label": "Roar For Good product page"
+        },
+        {
+          "url": "https://www.roarforgood.in/collections/mens-organic-t-shirt",
+          "label": "Organic cotton t-shirt collection (GOTS statement)"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "roarforgood-organic-vneck-tee",
+      "name": "Men Regular Fit Organic Cotton V Neck T-Shirt",
+      "brand": "Roar For Good",
+      "category": "clothing",
+      "product_type": "organic cotton t-shirt",
+      "swap_group": "tshirt",
+      "description": "A regular-fit V-neck t-shirt in organic cotton from Roar For Good's GOTS-presented organic range.",
+      "price_inr": 690,
+      "mrp_inr": null,
+      "price_note": "Listed price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.roarforgood.in/products/men-regular-fit-organic-cotton-v-neck-t-shirt",
+      "retailer": "Roar For Good official store",
+      "image_url": null,
+      "materials": [
+        [
+          "fabric",
+          "organic cotton",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Fit": "Men regular fit",
+        "Neck": "V neck"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "GOTS certified organic cotton (brand statement)",
+          "kind": "third_party_product",
+          "scope": "textile",
+          "note": "The brand presents its organic cotton collection as GOTS certified."
+        }
+      ],
+      "claims": [
+        "Organic cotton"
+      ],
+      "attrs": {
+        "material_key": "organic_cotton",
+        "contains_plastic": false,
+        "reuse_class": "reusable_long",
+        "eol": "textile_reuse",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "clothing",
+        "everyday",
+        "office",
+        "budget"
+      ],
+      "sources": [
+        {
+          "url": "https://www.roarforgood.in/products/men-regular-fit-organic-cotton-v-neck-t-shirt",
+          "label": "Roar For Good product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/roarforgood-organic-vneck-tee.jpg"
+    },
+    {
+      "id": "brownliving-all-season-kids-tee",
+      "name": "All Season Tee - 100% Organic Cotton T-shirt (kids)",
+      "brand": "Piroei",
+      "category": "clothing",
+      "product_type": "organic cotton kids t-shirt",
+      "swap_group": "tshirt",
+      "description": "A children's t-shirt in 100% organic cotton by Piroei, sold through Brown Living in sizes 6-9 months to 4-5 years.",
+      "price_inr": 1045,
+      "mrp_inr": null,
+      "price_note": "Listed price on the retailer (Brown Living).",
+      "availability": "in_stock",
+      "purchase_url": "https://brownliving.in/products/all-season-tee-100-organic-cotton-t-shirt",
+      "retailer": "Brown Living",
+      "image_url": null,
+      "materials": [
+        [
+          "fabric",
+          "100% organic cotton",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Sizes": "6-9M to 4-5Y",
+        "SKU": "CW - 01 - 0004/6 - 9M"
+      },
+      "packaging": {
+        "text": "Not described in the listing.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "100% organic cotton"
+      ],
+      "attrs": {
+        "material_key": "organic_cotton",
+        "contains_plastic": false,
+        "reuse_class": "reusable_long",
+        "eol": "textile_reuse",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "clothing",
+        "kids",
+        "baby",
+        "gifting"
+      ],
+      "sources": [
+        {
+          "url": "https://brownliving.in/products/all-season-tee-100-organic-cotton-t-shirt",
+          "label": "Brown Living product page"
+        }
+      ],
+      "verification": "page"
+    }
+  ]
+}

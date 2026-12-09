@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "catalogue_version": "2.0.0",
+    "verified_on": "2026-12-04",
+    "currency": "INR",
+    "market": "India",
+    "method": "Each record was compiled by reading the retailer's own product page or its own product listing through a web research tool on 2026-12-04. Name, brand, listed price, variant and purchase URL are taken from that page. Environmental attributes (material class, reusability, end-of-life route, packaging class) are recorded per field: 'verified' when the page states it, 'inferred' when it follows from the stated material and documented public recycling routes, and 'unknown' when the page does not say. Prices change frequently; they are the listed price on the verification date.",
+    "notes": "Fields marked 'unknown' are never treated as positive by the Eco Score. Baseline records in baselines.json are generic conventional product types, not specific products, and have no brand, price or purchase link.",
+    "categories": "Products are split across backend/data/products/*.json, one file per category."
+  },
+  "products": []
+}

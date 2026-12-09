@@ -1,0 +1,126 @@
+{
+  "products": [
+    {
+      "id": "dailydump-khamba-3tier-small",
+      "name": "Khamba Composter, Terracotta 3-Tier Small",
+      "brand": "Daily Dump",
+      "category": "composting",
+      "product_type": "terracotta home compost bin",
+      "swap_group": "composter",
+      "description": "A stackable three-tier terracotta composter for kitchen waste, sold with the sizes and dimensions listed on the page. It is designed for aerobic home composting without electricity.",
+      "price_inr": 2999,
+      "mrp_inr": null,
+      "price_note": "Listed price for the 3-tier small unit (site notes pricing applies in Bengaluru).",
+      "availability": "partial",
+      "purchase_url": "https://www.dailydump.org/products/khamba-composter-terracotta-stack-home-compost-bin",
+      "retailer": "Daily Dump official store",
+      "image_url": null,
+      "materials": [
+        [
+          "units and lid",
+          "handcrafted terracotta",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Tiers": "3 (small)",
+        "Height": "33 inch",
+        "Diameter": "12.5 inch",
+        "SKU": "TC0090"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "No electricity needed",
+        "Handcrafted terracotta"
+      ],
+      "attrs": {
+        "material_key": "terracotta",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "inert_ceramic",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "composting",
+        "kitchen waste",
+        "garden",
+        "home",
+        "zero waste"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dailydump.org/products/khamba-composter-terracotta-stack-home-compost-bin",
+          "label": "Daily Dump product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "dailydump-prithvi-khamba",
+      "name": "Prithvi Khamba Row Compost Bin",
+      "brand": "Daily Dump",
+      "category": "composting",
+      "product_type": "terracotta row composter",
+      "swap_group": "composter",
+      "description": "An outdoor aerobic row composter for gardens with soil, made of handcrafted terracotta and supplied as a base unit, top unit and lid. The page states it handles about 1 kg of kitchen waste a day per pair.",
+      "price_inr": 2799,
+      "mrp_inr": 3500,
+      "price_note": "Listed price (site notes pricing applies in Bengaluru).",
+      "availability": "partial",
+      "purchase_url": "https://www.dailydump.org/products/prithvi-khamba-earth-composter",
+      "retailer": "Daily Dump official store",
+      "image_url": null,
+      "materials": [
+        [
+          "units and lid",
+          "handcrafted terracotta",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Dimensions": "30 inch H x 12.5 inch dia",
+        "Capacity": "~1 kg kitchen waste/day per pair",
+        "Contents": "Base unit + top unit + lid",
+        "SKU": "TC0390"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "No mixing or shifting required",
+        "Handcrafted terracotta"
+      ],
+      "attrs": {
+        "material_key": "terracotta",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "inert_ceramic",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "composting",
+        "kitchen waste",
+        "garden",
+        "home",
+        "outdoor"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dailydump.org/products/prithvi-khamba-earth-composter",
+          "label": "Daily Dump product page"
+        }
+      ],
+      "verification": "page"
+    }
+  ]
+}

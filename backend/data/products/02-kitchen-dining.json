@@ -1,0 +1,734 @@
+{
+  "products": [
+    {
+      "id": "bare-necessities-family-straw-kit",
+      "name": "Family Straw Kit - 4 Reusable Stainless Steel Straws",
+      "brand": "Bare Necessities",
+      "category": "kitchen_dining",
+      "product_type": "reusable stainless steel drinking straws",
+      "swap_group": "straw",
+      "description": "Four colour-coded 304 stainless steel straws with a cleaning brush, packed as a household kit. The product page describes the steel grade and the pouch included.",
+      "price_inr": 699,
+      "mrp_inr": 800,
+      "price_note": "Listed sale price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://barenecessities.in/products/family-straw-kit-zero-waste-stainless-steel-eco-friendly",
+      "retailer": "Bare Necessities official store",
+      "image_url": null,
+      "materials": [
+        [
+          "straws",
+          "food-grade 18-8 (304) stainless steel",
+          "verified"
+        ],
+        [
+          "pouch",
+          "cotton",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Set": "4 straws + 1 cleaning brush",
+        "Steel grade": "304 (18-8)",
+        "Made in": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Plastic-free",
+        "Reusable"
+      ],
+      "attrs": {
+        "material_key": "stainless_steel",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_metal",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "home",
+        "travel",
+        "family",
+        "plastic-free",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://barenecessities.in/products/family-straw-kit-zero-waste-stainless-steel-eco-friendly",
+          "label": "Bare Necessities product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "scrapshala-steel-straws-set2",
+      "name": "Reusable Stainless Steel Straws (Set of 2)",
+      "brand": "Scrapshala",
+      "category": "kitchen_dining",
+      "product_type": "reusable stainless steel drinking straws",
+      "swap_group": "straw",
+      "description": "Two straight stainless steel straws with a cleaning brush and a cotton pouch, described as a plastic-free travel set made in India.",
+      "price_inr": 275,
+      "mrp_inr": null,
+      "price_note": "Listed price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://scrapshala.com/products/stainless-steel-straws-straight-pack-of-2",
+      "retailer": "Scrapshala official store",
+      "image_url": null,
+      "materials": [
+        [
+          "straws",
+          "stainless steel",
+          "verified"
+        ],
+        [
+          "pouch",
+          "cotton",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Set": "2 straws + cleaning brush + cotton pouch"
+      },
+      "packaging": {
+        "text": "Product is shipped in a reusable cotton pouch.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "Plastic-free",
+        "Travel friendly"
+      ],
+      "attrs": {
+        "material_key": "stainless_steel",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_metal",
+        "eol_basis": "material",
+        "packaging_class": "paper_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "travel",
+        "office",
+        "plastic-free",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://scrapshala.com/products/stainless-steel-straws-straight-pack-of-2",
+          "label": "Scrapshala product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "nestasia-stainless-straw-set-2",
+      "name": "Stainless Steel Straw Set of 2",
+      "brand": "Nestasia",
+      "category": "kitchen_dining",
+      "product_type": "reusable stainless steel drinking straws",
+      "swap_group": "straw",
+      "description": "Two straight 21.5 cm straws in 304 stainless steel, sold in several colour finishes. The page describes them as a reusable replacement for plastic straws.",
+      "price_inr": 220,
+      "mrp_inr": 300,
+      "price_note": "Listed sale price; currently shown as sold out on the brand store.",
+      "availability": "sold_out",
+      "purchase_url": "https://nestasia.in/products/stainless-steel-straw-set-of-2",
+      "retailer": "Nestasia official store",
+      "image_url": null,
+      "materials": [
+        [
+          "straws",
+          "304 stainless steel",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Set": "2 straws",
+        "Length": "21.5 cm",
+        "Steel grade": "304"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Reusable",
+        "Lightweight"
+      ],
+      "attrs": {
+        "material_key": "stainless_steel",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_metal",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "home",
+        "gifting",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://nestasia.in/products/stainless-steel-straw-set-of-2",
+          "label": "Nestasia product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/nestasia-stainless-straw-set-2.png"
+    },
+    {
+      "id": "dhanyam-steel-straw-pair",
+      "name": "Steel Straw (2 pcs with cleaning brush)",
+      "brand": "Dhanyam",
+      "category": "kitchen_dining",
+      "product_type": "reusable stainless steel drinking straws",
+      "swap_group": "straw",
+      "description": "A pair of food-grade stainless steel straws with a cleaning brush, sold by a Chennai-based natural products store for everyday drinks, juices and tender coconut.",
+      "price_inr": 130,
+      "mrp_inr": null,
+      "price_note": "Listed price for 2 pieces.",
+      "availability": "in_stock",
+      "purchase_url": "https://dhanyam.in/all-products/kitchenware/steel-straw",
+      "retailer": "Dhanyam",
+      "image_url": null,
+      "materials": [
+        [
+          "straws",
+          "food-grade stainless steel",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Set": "2 straws + cleaning brush"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Rust resistant",
+        "Reusable"
+      ],
+      "attrs": {
+        "material_key": "stainless_steel",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_metal",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "home",
+        "budget",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://dhanyam.in/all-products/kitchenware/steel-straw",
+          "label": "Dhanyam product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/dhanyam-steel-straw-pair.jpg"
+    },
+    {
+      "id": "iv-neem-wood-spoon",
+      "name": "Neem Wood Spoon",
+      "brand": "The Indus Valley",
+      "category": "kitchen_dining",
+      "product_type": "neem wood serving spoon",
+      "swap_group": "cutlery",
+      "description": "Handmade neem wood spoon with no polish or dye, described as food-safe, lightweight and anti-microbial. Packed and marketed by Good Roots Kitchenware.",
+      "price_inr": 140,
+      "mrp_inr": 149,
+      "price_note": "Listed price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.theindusvalley.in/products/neem-wood-spoon",
+      "retailer": "The Indus Valley official store",
+      "image_url": null,
+      "materials": [
+        [
+          "spoon",
+          "neem wood, unpolished and undyed",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Material": "Neem wood",
+        "Net weight": "17 g",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "No polish or dye",
+        "Lightweight"
+      ],
+      "attrs": {
+        "material_key": "neem_wood",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "cooking",
+        "home",
+        "plastic-free",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theindusvalley.in/products/neem-wood-spoon",
+          "label": "The Indus Valley product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "iv-neem-cooking-spoon-serve",
+      "name": "Neem Wood 24.6 cm Cooking Spoon (Serve)",
+      "brand": "The Indus Valley",
+      "category": "kitchen_dining",
+      "product_type": "neem wood cooking spoon",
+      "swap_group": "cutlery",
+      "description": "A 24.6 cm handmade neem wood spoon for serving rice, upma or pasta, with no polish or dye. Ideal with non-stick and cast-iron cookware.",
+      "price_inr": 189,
+      "mrp_inr": 309,
+      "price_note": "Listed sale price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.theindusvalley.in/products/neem-wood-cooking-spoon-serve",
+      "retailer": "The Indus Valley official store",
+      "image_url": null,
+      "materials": [
+        [
+          "spoon",
+          "neem wood, unpolished",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Length": "24.6 cm",
+        "Net weight": "56 g",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Handmade",
+        "No polish or dye"
+      ],
+      "attrs": {
+        "material_key": "neem_wood",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "cooking",
+        "home",
+        "plastic-free",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theindusvalley.in/products/neem-wood-cooking-spoon-serve",
+          "label": "The Indus Valley product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "iv-neem-cooking-spoon-stir",
+      "name": "Neem Wood 30 cm Cooking Spoon (Stir)",
+      "brand": "The Indus Valley",
+      "category": "kitchen_dining",
+      "product_type": "neem wood cooking spoon",
+      "swap_group": "cutlery",
+      "description": "A 30 cm neem wood spoon for stirring curries and soups, with a firm grip and an unpolished, food-safe finish.",
+      "price_inr": 225,
+      "mrp_inr": 379,
+      "price_note": "Listed sale price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.theindusvalley.in/products/neem-wood-cooking-spoon-stir",
+      "retailer": "The Indus Valley official store",
+      "image_url": null,
+      "materials": [
+        [
+          "spoon",
+          "neem wood, unpolished",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Length": "30 cm",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Handmade",
+        "100% natural wood"
+      ],
+      "attrs": {
+        "material_key": "neem_wood",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "cooking",
+        "home",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theindusvalley.in/products/neem-wood-cooking-spoon-stir",
+          "label": "The Indus Valley product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/iv-neem-cooking-spoon-stir.jpg"
+    },
+    {
+      "id": "iv-neem-ladles-set3",
+      "name": "Neem Wood Cooking & Serving Ladles, Set of 3",
+      "brand": "The Indus Valley",
+      "category": "kitchen_dining",
+      "product_type": "neem wood ladle set",
+      "swap_group": "cutlery",
+      "description": "Three neem wood ladles covering stirring, serving and flipping, described as toxin-free and anti-microbial with an unpolished finish.",
+      "price_inr": 519,
+      "mrp_inr": 539,
+      "price_note": "Listed price for the set of 3.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.theindusvalley.in/products/neem-wood-ladles-daily-essentials-1",
+      "retailer": "The Indus Valley official store",
+      "image_url": null,
+      "materials": [
+        [
+          "ladles",
+          "neem wood, unpolished",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Set": "3 ladles",
+        "Net quantity": "3 units",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Toxin-free",
+        "Lightweight"
+      ],
+      "attrs": {
+        "material_key": "neem_wood",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "cooking",
+        "home",
+        "gifting",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theindusvalley.in/products/neem-wood-ladles-daily-essentials-1",
+          "label": "The Indus Valley product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/iv-neem-ladles-set3.jpg"
+    },
+    {
+      "id": "iv-neem-spatula-set4",
+      "name": "Neem Wood Spatulas, Set of 4",
+      "brand": "The Indus Valley",
+      "category": "kitchen_dining",
+      "product_type": "neem wood spatula set",
+      "swap_group": "cutlery",
+      "description": "Four thick, long neem wood spatulas for flipping and mixing, sold as a set with a smooth, unpolished finish that will not scratch cookware.",
+      "price_inr": 559,
+      "mrp_inr": 599,
+      "price_note": "Listed price for the set of 4.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.theindusvalley.in/products/neem-wood-spatulas-for-cooking-serving-thick-long-sturdy-large-set-of-5",
+      "retailer": "The Indus Valley official store",
+      "image_url": null,
+      "materials": [
+        [
+          "spatulas",
+          "neem wood, unpolished",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Set": "4 spatulas",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Scratch-free on cookware",
+        "Handmade"
+      ],
+      "attrs": {
+        "material_key": "neem_wood",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "cooking",
+        "home",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theindusvalley.in/products/neem-wood-spatulas-for-cooking-serving-thick-long-sturdy-large-set-of-5",
+          "label": "The Indus Valley product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "iv-neem-salad-spoon-set2",
+      "name": "2-Piece Salad Serving Spoon Set - Neem Wood",
+      "brand": "The Indus Valley",
+      "category": "kitchen_dining",
+      "product_type": "neem wood salad servers",
+      "swap_group": "cutlery",
+      "description": "A two-piece neem wood salad serving set with a comfortable grip, made without polish or dye.",
+      "price_inr": 459,
+      "mrp_inr": 469,
+      "price_note": "Listed price for the 2-piece set.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.theindusvalley.in/products/salad-serving-spoon-set-2-piece-neem-wood",
+      "retailer": "The Indus Valley official store",
+      "image_url": null,
+      "materials": [
+        [
+          "spoons",
+          "neem wood, unpolished",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Set": "2 spoons",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Handmade",
+        "No polish or dye"
+      ],
+      "attrs": {
+        "material_key": "neem_wood",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "dining",
+        "home",
+        "gifting",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theindusvalley.in/products/salad-serving-spoon-set-2-piece-neem-wood",
+          "label": "The Indus Valley product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/iv-neem-salad-spoon-set2.jpg"
+    },
+    {
+      "id": "zishta-neem-wood-kitchen-set",
+      "name": "Neem Wood Kitchen Set (chopping board, ladles, spice spoons)",
+      "brand": "Zishta",
+      "category": "kitchen_dining",
+      "product_type": "neem wood kitchen utensil set",
+      "swap_group": "cutlery",
+      "description": "A handcrafted neem wood kitchen set made by artisans in West Bengal, combining a chopping board, ladles and spice spoons for everyday cooking.",
+      "price_inr": 2110,
+      "mrp_inr": 3080,
+      "price_note": "Listed sale price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.zishta.com/products/neem-wood-kitchen-set",
+      "retailer": "Zishta official store",
+      "image_url": null,
+      "materials": [
+        [
+          "utensils",
+          "neem wood",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Contents": "Chopping board, ladles, spice spoons",
+        "Crafted in": "West Bengal"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Handcrafted by artisans"
+      ],
+      "attrs": {
+        "material_key": "neem_wood",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "compostable_natural",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "cooking",
+        "gifting",
+        "home",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://www.zishta.com/products/neem-wood-kitchen-set",
+          "label": "Zishta product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/zishta-neem-wood-kitchen-set.jpg"
+    },
+    {
+      "id": "iv-cast-iron-dosa-tawa-25",
+      "name": "Cast Iron Dosa Tawa, 25 cm",
+      "brand": "The Indus Valley",
+      "category": "kitchen_dining",
+      "product_type": "cast iron dosa tawa",
+      "swap_group": "cookware",
+      "description": "A pre-seasoned 25 cm cast iron dosa tawa with a handle, suitable for induction and gas. Cast iron has no synthetic non-stick coating to wear off.",
+      "price_inr": 999,
+      "mrp_inr": 1559,
+      "price_note": "Listed sale price for the 25 cm size.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.theindusvalley.in/products/castrong-cast-iron-tawa-with-handle-seasoned-100-pure-toxin-free-induction",
+      "retailer": "The Indus Valley official store",
+      "image_url": null,
+      "materials": [
+        [
+          "body",
+          "cast iron",
+          "verified"
+        ],
+        [
+          "handle",
+          "cast iron",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Diameter": "25 cm",
+        "Compatibility": "Gas and induction",
+        "Finish": "Pre-seasoned"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Pre-seasoned",
+        "No synthetic coating"
+      ],
+      "attrs": {
+        "material_key": "cast_iron",
+        "contains_plastic": false,
+        "reuse_class": "durable_reusable",
+        "eol": "recyclable_metal",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "kitchen",
+        "cooking",
+        "dosa",
+        "home",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theindusvalley.in/products/castrong-cast-iron-tawa-with-handle-seasoned-100-pure-toxin-free-induction",
+          "label": "The Indus Valley product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/iv-cast-iron-dosa-tawa-25.jpg"
+    }
+  ]
+}

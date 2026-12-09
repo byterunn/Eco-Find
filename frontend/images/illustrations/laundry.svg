@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <title>laundry illustration</title>
+  <ellipse cx="80" cy="102" rx="36" ry="4" fill="#e0dace"/>
+  <g transform="translate(23 2) scale(1.14)" fill="#c5d2bc" stroke="#385344" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M39 20h21v11l8 7 7 35q2 10-9 10H32q-7 0-6-9l5-34 8-8z M56 38q14 2 12 18h-8z M33 55h18v15H32z"/>
+  </g>
+</svg>

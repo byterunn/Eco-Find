@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <title>ceiling fan illustration</title>
+  <ellipse cx="80" cy="102" rx="36" ry="4" fill="#e0dace"/>
+  <g transform="translate(23 2) scale(1.14)" fill="#c5d2bc" stroke="#385344" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M48 44Q43 34 18 23q-8 4-6 11l30 18z M55 45l23-26q10-4 11 4L65 51z M53 57q10 15 7 31-7 6-12-1l-3-30z M42 51a9 9 0 1 0 18 0 9 9 0 1 0-18 0"/>
+  </g>
+</svg>

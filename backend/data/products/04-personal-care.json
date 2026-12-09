@@ -1,0 +1,953 @@
+{
+  "products": [
+    {
+      "id": "beco-bamboo-toothbrush-4",
+      "name": "Bamboo Toothbrush with Activated Charcoal Bristles, Pack of 4",
+      "brand": "BECO",
+      "category": "personal_care",
+      "product_type": "bamboo toothbrush",
+      "swap_group": "toothbrush",
+      "description": "Four toothbrushes with biodegradable bamboo handles and charcoal-treated nylon bristles. BECO markets the handle as biodegradable; the bristles are plastic.",
+      "price_inr": 360,
+      "mrp_inr": 360,
+      "price_note": "Listed price for the pack of 4 on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.letsbeco.com/products/bamboo-toothbrush-charcoal-activated-bristles-pack-of-4",
+      "retailer": "BECO official store",
+      "image_url": null,
+      "materials": [
+        [
+          "handle",
+          "bamboo",
+          "verified"
+        ],
+        [
+          "bristles",
+          "nylon (plastic)",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Pack": "4 toothbrushes",
+        "Bristles": "Charcoal-treated nylon",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Biodegradable handle",
+        "Safe for sensitive gums"
+      ],
+      "attrs": {
+        "material_key": "bamboo",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "compostable_with_nonrecyclable_part",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "oral care",
+        "daily",
+        "family",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://www.letsbeco.com/products/bamboo-toothbrush-charcoal-activated-bristles-pack-of-4",
+          "label": "BECO product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/beco-bamboo-toothbrush-4.png"
+    },
+    {
+      "id": "bare-necessities-bamboo-toothbrush",
+      "name": "Compostable Bamboo Toothbrush",
+      "brand": "Bare Necessities",
+      "category": "personal_care",
+      "product_type": "bamboo toothbrush",
+      "swap_group": "toothbrush",
+      "description": "A bamboo-handled toothbrush with BPA-free nylon bristles, sold in packs of two or four. The seller calls it 'FDA-approved'; no product-level third-party certification is named.",
+      "price_inr": 200,
+      "mrp_inr": null,
+      "price_note": "Listed price for a pack of 2.",
+      "availability": "in_stock",
+      "purchase_url": "https://barenecessities.in/products/compostable-bamboo-tooth-brush-zero-waste-eco-friendly",
+      "retailer": "Bare Necessities official store",
+      "image_url": null,
+      "materials": [
+        [
+          "handle",
+          "bamboo",
+          "verified"
+        ],
+        [
+          "bristles",
+          "BPA-free nylon",
+          "verified"
+        ],
+        [
+          "coating",
+          "water-repellent anti-fungal coating (not specified)",
+          "unknown"
+        ]
+      ],
+      "specs": {
+        "Pack": "2 (also sold as 4)",
+        "Bristles": "BPA-free nylon",
+        "Country of origin": "India"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "FDA-approved (seller claim, no standard named)",
+          "kind": "claim",
+          "scope": "product",
+          "note": "No certificate number, standard or issuing body is named."
+        }
+      ],
+      "claims": [
+        "FDA-approved (as stated by seller)",
+        "Compostable handle"
+      ],
+      "attrs": {
+        "material_key": "bamboo",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "compostable_with_nonrecyclable_part",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "oral care",
+        "daily",
+        "family",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://barenecessities.in/products/compostable-bamboo-tooth-brush-zero-waste-eco-friendly",
+          "label": "Bare Necessities product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/bare-necessities-bamboo-toothbrush.jpg"
+    },
+    {
+      "id": "bamboo-india-toothbrush-adult",
+      "name": "Bamboo Toothbrush Natural Adult",
+      "brand": "Bamboo India",
+      "category": "personal_care",
+      "product_type": "bamboo toothbrush",
+      "swap_group": "toothbrush",
+      "description": "A natural bamboo-handled adult toothbrush with BPA-free bristles. The brand states the bamboo is heat-treated to carbonise the surface for water resistance.",
+      "price_inr": 65,
+      "mrp_inr": 70,
+      "price_note": "Listed price for one brush.",
+      "availability": "in_stock",
+      "purchase_url": "https://bambooindia.com/products/btnra01",
+      "retailer": "Bamboo India official store",
+      "image_url": null,
+      "materials": [
+        [
+          "handle",
+          "heat-treated bamboo",
+          "verified"
+        ],
+        [
+          "bristles",
+          "BPA-free nylon",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Bristles": "BPA-free nylon",
+        "Handle": "Carbonised bamboo"
+      },
+      "packaging": {
+        "text": "Product page describes biodegradable packing.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "Compostable brush handle",
+        "Biodegradable packing"
+      ],
+      "attrs": {
+        "material_key": "bamboo",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "compostable_with_nonrecyclable_part",
+        "eol_basis": "material",
+        "packaging_class": "paper_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "oral care",
+        "daily",
+        "budget",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://bambooindia.com/products/btnra01",
+          "label": "Bamboo India product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/bamboo-india-toothbrush-adult.jpg"
+    },
+    {
+      "id": "bamboo-india-nano-toothbrush",
+      "name": "Bamboo Toothbrush Nano White Ultra Soft",
+      "brand": "Bamboo India",
+      "category": "personal_care",
+      "product_type": "bamboo toothbrush",
+      "swap_group": "toothbrush",
+      "description": "A round-handle bamboo toothbrush with ultra-soft nano bristles for sensitive gums, from the same carbonised-bamboo range.",
+      "price_inr": 149,
+      "mrp_inr": null,
+      "price_note": "Listed price for one brush.",
+      "availability": "in_stock",
+      "purchase_url": "https://bambooindia.com/products/bambootoothbrushnanowhite",
+      "retailer": "Bamboo India official store",
+      "image_url": null,
+      "materials": [
+        [
+          "handle",
+          "heat-treated bamboo",
+          "verified"
+        ],
+        [
+          "bristles",
+          "BPA-free nylon",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Bristles": "Ultra-soft nano bristles",
+        "Handle": "Carbonised bamboo"
+      },
+      "packaging": {
+        "text": "Product page describes biodegradable packing.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "Compostable brush handle",
+        "Biodegradable packing"
+      ],
+      "attrs": {
+        "material_key": "bamboo",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "compostable_with_nonrecyclable_part",
+        "eol_basis": "material",
+        "packaging_class": "paper_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "oral care",
+        "sensitive gums",
+        "daily"
+      ],
+      "sources": [
+        {
+          "url": "https://bambooindia.com/products/bambootoothbrushnanowhite",
+          "label": "Bamboo India product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/bamboo-india-nano-toothbrush.png"
+    },
+    {
+      "id": "arani-bamboo-toothbrush",
+      "name": "Bamboo Toothbrush (Adults)",
+      "brand": "Arani Ecosteps",
+      "category": "personal_care",
+      "product_type": "bamboo toothbrush",
+      "swap_group": "toothbrush",
+      "description": "A single bamboo toothbrush with a symbol on the handle so family members can tell them apart. The seller states each brush is wrapped in a paper envelope inside a cardboard box, both home compostable.",
+      "price_inr": 50,
+      "mrp_inr": 120,
+      "price_note": "Listed sale price for one brush.",
+      "availability": "in_stock",
+      "purchase_url": "https://aranieco.com/products/bamboo-toothbrush-adults",
+      "retailer": "Arani Ecosteps official store",
+      "image_url": null,
+      "materials": [
+        [
+          "handle",
+          "bamboo",
+          "verified"
+        ],
+        [
+          "bristles",
+          "nylon (plastic)",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Net quantity": "1 bamboo toothbrush",
+        "Manufactured by": "Amwoodo Eco Products"
+      },
+      "packaging": {
+        "text": "Paper envelope inside an individual cardboard box; seller states both are home compostable and recyclable.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "Home compostable packaging"
+      ],
+      "attrs": {
+        "material_key": "bamboo",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "compostable_with_nonrecyclable_part",
+        "eol_basis": "material",
+        "packaging_class": "plastic_free_compostable",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "oral care",
+        "budget",
+        "family",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://aranieco.com/products/bamboo-toothbrush-adults",
+          "label": "Arani Ecosteps product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/arani-bamboo-toothbrush.jpg"
+    },
+    {
+      "id": "purexa-bamboo-charcoal-toothbrush",
+      "name": "Bamboo Charcoal Toothbrush",
+      "brand": "PUREXA",
+      "category": "personal_care",
+      "product_type": "bamboo toothbrush",
+      "swap_group": "toothbrush",
+      "description": "A bamboo-handled toothbrush with charcoal bristles, sold in packs of two upwards. PUREXA describes the handle as a plastic-free alternative to conventional brushes.",
+      "price_inr": 126,
+      "mrp_inr": 176,
+      "price_note": "Listed price for a pack of 2.",
+      "availability": "in_stock",
+      "purchase_url": "https://purexa.in/products/bamboo-charcoal-toothbrush",
+      "retailer": "PUREXA official store",
+      "image_url": null,
+      "materials": [
+        [
+          "handle",
+          "bamboo",
+          "verified"
+        ],
+        [
+          "bristles",
+          "charcoal-treated nylon",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Pack": "2 (also sold as 4, 6, 8, 10)"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Plastic-free handle"
+      ],
+      "attrs": {
+        "material_key": "bamboo",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "compostable_with_nonrecyclable_part",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "oral care",
+        "daily",
+        "family"
+      ],
+      "sources": [
+        {
+          "url": "https://purexa.in/products/bamboo-charcoal-toothbrush",
+          "label": "PUREXA product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/purexa-bamboo-charcoal-toothbrush.png"
+    },
+    {
+      "id": "onearth-bamboo-toothbrush-4",
+      "name": "Bamboo Toothbrush - Pack of 4",
+      "brand": "ONEarth",
+      "category": "personal_care",
+      "product_type": "bamboo toothbrush",
+      "swap_group": "toothbrush",
+      "description": "A pack of four bamboo toothbrushes with a choice of coloured, natural or charcoal bristles, marketed for adults and children.",
+      "price_inr": 240,
+      "mrp_inr": 396,
+      "price_note": "Listed price for the pack of 4.",
+      "availability": "in_stock",
+      "purchase_url": "https://www.myonearth.com/products/bamboo-toothbrush-pack-of-4",
+      "retailer": "ONEarth official store",
+      "image_url": null,
+      "materials": [
+        [
+          "handle",
+          "bamboo",
+          "verified"
+        ],
+        [
+          "bristles",
+          "nylon (plastic)",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Pack": "4 toothbrushes",
+        "Options": "Coloured / natural / charcoal bristles"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Bamboo handle"
+      ],
+      "attrs": {
+        "material_key": "bamboo",
+        "contains_plastic": true,
+        "reuse_class": "consumable",
+        "eol": "compostable_with_nonrecyclable_part",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "oral care",
+        "family",
+        "daily"
+      ],
+      "sources": [
+        {
+          "url": "https://www.myonearth.com/products/bamboo-toothbrush-pack-of-4",
+          "label": "ONEarth product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "asan-menstrual-cup",
+      "name": "Asan Menstrual Cup",
+      "brand": "Asan",
+      "category": "personal_care",
+      "product_type": "reusable menstrual cup",
+      "swap_group": "period_care",
+      "description": "A reusable medical-grade silicone menstrual cup with a patented removal ring, sold in light/medium and heavy flow sizes. The seller states ISO certification and a 1-for-1 donation programme.",
+      "price_inr": 1620,
+      "mrp_inr": 1800,
+      "price_note": "Listed sale price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://asancup.in/products/asan-menstrual-cup",
+      "retailer": "Asan India official store",
+      "image_url": null,
+      "materials": [
+        [
+          "cup",
+          "medical-grade silicone",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Sizes": "Light/medium flow, heavy flow",
+        "Material": "Premium silicone",
+        "Certification stated": "ISO certified (scope not stated)"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [
+        {
+          "name": "ISO certified (as stated by seller)",
+          "kind": "company_level",
+          "scope": "company",
+          "note": "The product page does not name the standard number or scope."
+        }
+      ],
+      "claims": [
+        "ISO certified",
+        "Reusable"
+      ],
+      "attrs": {
+        "material_key": "medical_silicone",
+        "contains_plastic": false,
+        "reuse_class": "reusable_long",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "personal care",
+        "period care",
+        "reusable",
+        "women",
+        "everyday"
+      ],
+      "sources": [
+        {
+          "url": "https://asancup.in/products/asan-menstrual-cup",
+          "label": "Asan product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/asan-menstrual-cup.png"
+    },
+    {
+      "id": "namyaa-menstrual-cup",
+      "name": "Reusable Menstrual Cup",
+      "brand": "Namyaa",
+      "category": "personal_care",
+      "product_type": "reusable menstrual cup",
+      "swap_group": "period_care",
+      "description": "A flexible silicone menstrual cup in small, medium and large sizes, sold as a single pack. The listing describes cleaning and sterilising between uses.",
+      "price_inr": 229,
+      "mrp_inr": 499,
+      "price_note": "Listed sale price for the single pack, small size.",
+      "availability": "in_stock",
+      "purchase_url": "https://namyaa.in/products/reusable-menstrual-cup-1",
+      "retailer": "Namyaa official store",
+      "image_url": null,
+      "materials": [
+        [
+          "cup",
+          "silicone",
+          "verified"
+        ]
+      ],
+      "specs": {
+        "Sizes": "Small, medium, large",
+        "Pack": "Single cup"
+      },
+      "packaging": {
+        "text": "Not described on the product page.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Reusable"
+      ],
+      "attrs": {
+        "material_key": "medical_silicone",
+        "contains_plastic": false,
+        "reuse_class": "reusable_long",
+        "eol": "not_readily_recyclable",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "personal care",
+        "period care",
+        "reusable",
+        "women",
+        "budget"
+      ],
+      "sources": [
+        {
+          "url": "https://namyaa.in/products/reusable-menstrual-cup-1",
+          "label": "Namyaa product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "brownliving-patchouli-soap",
+      "name": "100% Natural Patchouli Soap, Handmade Body Cleansing Bar",
+      "brand": "Brown Living",
+      "category": "personal_care",
+      "product_type": "handmade soap bar",
+      "swap_group": "body_wash",
+      "description": "A handmade cold-process soap bar scented with patchouli essential oil, sold unwrapped as a solid bar instead of a bottled body wash.",
+      "price_inr": 259,
+      "mrp_inr": 289,
+      "price_note": "Listed sale price on the retailer (Brown Living).",
+      "availability": "in_stock",
+      "purchase_url": "https://brownliving.in/products/100-natural-patchouli-soap",
+      "retailer": "Brown Living",
+      "image_url": null,
+      "materials": [
+        [
+          "bar",
+          "saponified oils with patchouli essential oil (full INCI not shown)",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Form": "Solid bar",
+        "Scent": "Patchouli"
+      },
+      "packaging": {
+        "text": "Not described in the listing beyond the bar itself.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Handmade",
+        "100% natural (seller wording, not a certification)"
+      ],
+      "attrs": {
+        "material_key": "solid_bar",
+        "contains_plastic": false,
+        "reuse_class": "consumable_low_packaging",
+        "eol": "unknown",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "personal care",
+        "plastic-free",
+        "gifting"
+      ],
+      "sources": [
+        {
+          "url": "https://brownliving.in/products/100-natural-patchouli-soap",
+          "label": "Brown Living product page"
+        }
+      ],
+      "verification": "page",
+      "image": "images/brownliving-patchouli-soap.png"
+    },
+    {
+      "id": "brownliving-sweet-orange-soap",
+      "name": "100% Natural Sweet Orange / Ylang Ylang Soap",
+      "brand": "Brown Living",
+      "category": "personal_care",
+      "product_type": "handmade soap bar",
+      "swap_group": "body_wash",
+      "description": "A handmade body soap bar with sweet orange and ylang ylang essential oils, sold as a solid bar with the SKU printed on the listing.",
+      "price_inr": 259,
+      "mrp_inr": 289,
+      "price_note": "Listed sale price on the retailer (Brown Living).",
+      "availability": "in_stock",
+      "purchase_url": "https://brownliving.in/products/100-natural-sweet-orange-ylang-ylang-soap",
+      "retailer": "Brown Living",
+      "image_url": null,
+      "materials": [
+        [
+          "bar",
+          "saponified oils with essential oils (full INCI not shown)",
+          "inferred"
+        ]
+      ],
+      "specs": {
+        "Form": "Solid bar",
+        "SKU": "FFSOOY100G",
+        "Scent": "Sweet orange and ylang ylang"
+      },
+      "packaging": {
+        "text": "Not described in the listing beyond the bar itself.",
+        "status": "unknown"
+      },
+      "certifications": [],
+      "claims": [
+        "Handmade",
+        "100% natural (seller wording, not a certification)"
+      ],
+      "attrs": {
+        "material_key": "solid_bar",
+        "contains_plastic": false,
+        "reuse_class": "consumable_low_packaging",
+        "eol": "unknown",
+        "eol_basis": "material",
+        "packaging_class": "unknown",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "personal care",
+        "plastic-free",
+        "gifting"
+      ],
+      "sources": [
+        {
+          "url": "https://brownliving.in/products/100-natural-sweet-orange-ylang-ylang-soap",
+          "label": "Brown Living product page"
+        }
+      ],
+      "verification": "page"
+    },
+    {
+      "id": "kaura-shine-shampoo-bar",
+      "name": "Shine Solid Shampoo Bar",
+      "brand": "Kaura",
+      "category": "personal_care",
+      "product_type": "solid shampoo bar",
+      "swap_group": "shampoo",
+      "description": "A solid shampoo bar made in small batches with essential oils, sold without a bottle. Kaura states its bars are made without plastic packaging.",
+      "price_inr": 579,
+      "mrp_inr": null,
+      "price_note": "Listed price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://kauraindia.com/products/shine-solid-shampoo-bar",
+      "retailer": "Kaura official store",
+      "image_url": null,
+      "materials": [
+        [
+          "bar",
+          "solid shampoo formulation (full INCI not shown on the listing)",
+          "unknown"
+        ]
+      ],
+      "specs": {
+        "Form": "Solid bar",
+        "Plastic packaging": "None stated"
+      },
+      "packaging": {
+        "text": "Seller states the bars are made without plastic packaging.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "Plastic-free packaging"
+      ],
+      "attrs": {
+        "material_key": "solid_bar",
+        "contains_plastic": false,
+        "reuse_class": "consumable_low_packaging",
+        "eol": "unknown",
+        "eol_basis": "material",
+        "packaging_class": "plastic_free_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "hair",
+        "personal care",
+        "plastic-free",
+        "zero waste"
+      ],
+      "sources": [
+        {
+          "url": "https://kauraindia.com/products/shine-solid-shampoo-bar",
+          "label": "Kaura product page"
+        },
+        {
+          "url": "https://kauraindia.com/collections/solid-shampoo-bar",
+          "label": "Kaura solid shampoo collection"
+        }
+      ],
+      "verification": "listing"
+    },
+    {
+      "id": "kaura-coffee-shampoo-bar",
+      "name": "Coffee Solid Shampoo Bar",
+      "brand": "Kaura",
+      "category": "personal_care",
+      "product_type": "solid shampoo bar",
+      "swap_group": "shampoo",
+      "description": "A solid shampoo bar with coffee, part of Kaura's small-batch aromatherapy range. Sold as a bare bar without a plastic bottle.",
+      "price_inr": 579,
+      "mrp_inr": null,
+      "price_note": "Listed price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://kauraindia.com/products/coffee-solid-shampoo-bar",
+      "retailer": "Kaura official store",
+      "image_url": null,
+      "materials": [
+        [
+          "bar",
+          "solid shampoo formulation (full INCI not shown on the listing)",
+          "unknown"
+        ]
+      ],
+      "specs": {
+        "Form": "Solid bar"
+      },
+      "packaging": {
+        "text": "Seller states the bars are made without plastic packaging.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "Plastic-free packaging"
+      ],
+      "attrs": {
+        "material_key": "solid_bar",
+        "contains_plastic": false,
+        "reuse_class": "consumable_low_packaging",
+        "eol": "unknown",
+        "eol_basis": "material",
+        "packaging_class": "plastic_free_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "hair",
+        "personal care",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://kauraindia.com/products/coffee-solid-shampoo-bar",
+          "label": "Kaura product page"
+        },
+        {
+          "url": "https://kauraindia.com/collections/solid-shampoo-bar",
+          "label": "Kaura solid shampoo collection"
+        }
+      ],
+      "verification": "listing",
+      "image": "images/kaura-coffee-shampoo-bar.jpg"
+    },
+    {
+      "id": "kaura-serenity-shampoo-bar",
+      "name": "Serenity Solid Shampoo Bar",
+      "brand": "Kaura",
+      "category": "personal_care",
+      "product_type": "solid shampoo bar",
+      "swap_group": "shampoo",
+      "description": "A solid shampoo bar in Kaura's calming 'Serenity' blend, sold without a bottle as part of the brand's plastic-free packaging range.",
+      "price_inr": 579,
+      "mrp_inr": null,
+      "price_note": "Listed price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://kauraindia.com/products/serenity-solid-shampoo-bar",
+      "retailer": "Kaura official store",
+      "image_url": null,
+      "materials": [
+        [
+          "bar",
+          "solid shampoo formulation (full INCI not shown on the listing)",
+          "unknown"
+        ]
+      ],
+      "specs": {
+        "Form": "Solid bar"
+      },
+      "packaging": {
+        "text": "Seller states the bars are made without plastic packaging.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "Plastic-free packaging"
+      ],
+      "attrs": {
+        "material_key": "solid_bar",
+        "contains_plastic": false,
+        "reuse_class": "consumable_low_packaging",
+        "eol": "unknown",
+        "eol_basis": "material",
+        "packaging_class": "plastic_free_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "hair",
+        "personal care",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://kauraindia.com/products/serenity-solid-shampoo-bar",
+          "label": "Kaura product page"
+        },
+        {
+          "url": "https://kauraindia.com/collections/solid-shampoo-bar",
+          "label": "Kaura solid shampoo collection"
+        }
+      ],
+      "verification": "listing"
+    },
+    {
+      "id": "kaura-warmth-shampoo-bar",
+      "name": "Warmth Solid Shampoo Bar",
+      "brand": "Kaura",
+      "category": "personal_care",
+      "product_type": "solid shampoo bar",
+      "swap_group": "shampoo",
+      "description": "A solid shampoo bar from Kaura's warming 'Warmth' blend, sold as a bare bar with no plastic packaging.",
+      "price_inr": 579,
+      "mrp_inr": null,
+      "price_note": "Listed price on the brand store.",
+      "availability": "in_stock",
+      "purchase_url": "https://kauraindia.com/products/warmth-solid-shampoo-bar",
+      "retailer": "Kaura official store",
+      "image_url": null,
+      "materials": [
+        [
+          "bar",
+          "solid shampoo formulation (full INCI not shown on the listing)",
+          "unknown"
+        ]
+      ],
+      "specs": {
+        "Form": "Solid bar"
+      },
+      "packaging": {
+        "text": "Seller states the bars are made without plastic packaging.",
+        "status": "verified"
+      },
+      "certifications": [],
+      "claims": [
+        "Plastic-free packaging"
+      ],
+      "attrs": {
+        "material_key": "solid_bar",
+        "contains_plastic": false,
+        "reuse_class": "consumable_low_packaging",
+        "eol": "unknown",
+        "eol_basis": "material",
+        "packaging_class": "plastic_free_recyclable",
+        "warranty_months": null
+      },
+      "tags": [
+        "bathroom",
+        "hair",
+        "personal care",
+        "plastic-free"
+      ],
+      "sources": [
+        {
+          "url": "https://kauraindia.com/products/warmth-solid-shampoo-bar",
+          "label": "Kaura product page"
+        },
+        {
+          "url": "https://kauraindia.com/collections/solid-shampoo-bar",
+          "label": "Kaura solid shampoo collection"
+        }
+      ],
+      "verification": "listing",
+      "image": "images/kaura-warmth-shampoo-bar.jpg"
+    }
+  ]
+}

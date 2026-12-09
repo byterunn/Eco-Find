@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <title>cutlery illustration</title>
+  <ellipse cx="80" cy="102" rx="36" ry="4" fill="#e0dace"/>
+  <g transform="translate(23 2) scale(1.14)" fill="#c5d2bc" stroke="#385344" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M34 18c-12 0-13 26-3 30l-1 34q4 7 8 0l-1-34c10-5 9-30-3-30z M58 19h16l-1 20-6 7 1 36q-3 6-7 0l1-36-6-7z"/>
+  </g>
+</svg>
