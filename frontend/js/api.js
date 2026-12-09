@@ -26,12 +26,14 @@ async function request(path, options = {}) {
     const message = (body && body.error) || `Request failed (${res.status})`;
     const error = new Error(message);
     error.status = res.status;
+    error.detailIndex = body?.detail_index;
     throw error;
   }
   return body;
 }
 
 export const api = {
+  chat: (messages) => request("/eeko", {method: "POST", body: JSON.stringify({mode: "green", messages})}),
   account: () => request("/account"),
   authenticate: (action, fields = {}) => request("/account/" + action, {method:"POST", body:JSON.stringify(fields)}),
   meta: () => request("/meta"),

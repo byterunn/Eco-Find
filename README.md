@@ -320,3 +320,15 @@ with unknown/verified/inferred handling, a functioning EcoSwap, product detail p
 saved products, an educational section, a persistent SQLite backend, validation, tests, and a
 responsive premium interface. Where something could not be verified (an image, a price, a
 certification), the application says so instead of inventing it.
+## Customer support
+
+Users can raise a ticket after chatting with eeko in Customer support. Signed-in users can see their tickets in the same account. Guest tickets are available in the browser that submitted them.
+
+A support executive with access to the EcoFind installation can list open tickets and post a resolution using the same database as the running app.
+
+```sh
+python -m flask --app backend.app tickets
+python -m flask --app backend.app resolve-ticket TICKET_REFERENCE
+```
+
+The second command prompts for the reply. The user can select **Refresh tickets** to read it.

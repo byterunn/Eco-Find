@@ -1,3 +1,4 @@
+import { mountChat } from "./eeko.js";
 import { accountView } from "./account.js";
 import { compareView } from "./compare.js";
 // EcoFind single-page application: hash router + views.
@@ -533,12 +534,14 @@ async function savedView() {
 /* ------------------------------------------------------------------ learn */
 async function learnView() {
   const data = await api.learn();
+  if (document.body.dataset.route !== "learn") return;
   main.innerHTML = `
   <section class="section">
     <div class="wrap">
       <p class="eyebrow">Make greener choices</p>
       <h1>${esc(data.title)}</h1>
       <p class="lede narrow">${esc(data.intro)}</p>
+      <div id="green-chat"></div>
       <div class="learn-grid">
         <nav class="learn-nav" aria-label="Sections">
           ${data.sections.map((s, i) => `<a href="#/learn" data-jump="${esc(s.id)}">${i + 1}. ${esc(s.title)}</a>`).join("")}
@@ -556,6 +559,7 @@ async function learnView() {
       </div>
     </div>
   </section>`;
+  mountChat($("#green-chat"), "green");
   $$("[data-jump]", main).forEach((a) => a.addEventListener("click", (e) => {
     e.preventDefault();
     document.getElementById("learn-" + a.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" });

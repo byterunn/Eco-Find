@@ -4,6 +4,7 @@ Run:  python run.py        (serves the API + frontend on http://127.0.0.1:5000)
 """
 from __future__ import annotations
 
+import click
 import os
 from dataclasses import dataclass
 from pathlib import Path
@@ -39,6 +40,28 @@ def create_app(db_path: str | None = None) -> Flask:
     rec = Recommender(repo.all_products())
     app.config["SERVICES"] = Services(repo=repo, rec=rec, swap=EcoSwap(rec, baselines), meta=meta)
     app.register_blueprint(api)
+
+    @app.cli.command("tickets")
+    def ticket_queue():
+        """List open issues for the customer support executive."""
+        with repo.connect() as con:
+            for row in con.execute("SELECT reference,issue FROM support_tickets WHERE status='Open' ORDER BY created_at"):
+                click.echo(f"{row['reference']}  {row['issue']}")
+
+    @app.cli.command("resolve-ticket")
+    @click.argument("reference")
+    @click.option("--reply", prompt=True)
+    def resolve_ticket(reference, reply):
+        """Resolve a ticket and publish the executive's reply to its owner."""
+        if not reply.strip():
+            raise click.ClickException("Enter a resolution")
+        with repo.connect() as con:
+            changed = con.execute("UPDATE support_tickets SET status='Resolved',reply=? WHERE reference=? AND status='Open'",
+                                  (reply.strip(), reference)).rowcount
+            if not changed:
+                raise click.ClickException("Open ticket not found")
+            con.commit()
+        click.echo("Resolution saved.")
 
     @app.get("/")
     def index():

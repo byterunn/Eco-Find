@@ -139,3 +139,47 @@ def test_link_comparison_uses_shared_evidence(client, monkeypatch):
     a, b = response.get_json()["products"]
     assert a["comparison_score"] == 85 and b["comparison_score"] == 25
     assert next(c for c in a["eco"]["components"] if c["key"] == "durability")["basis"] == "inferred"
+def test_eeko_responses(client):
+    for query, expected in [
+        ("What does FSC mean?", "forest"),
+        ("how do i reduce plastic usage", "Use what you have first"),
+        ("what are the alternatives for plastic straws", "Steel Straw"),
+    ]:
+        response = client.post("/api/eeko", json={"mode": "green", "messages": [query]})
+        assert response.status_code == 200
+        assert expected in response.get_json()["reply"]
+
+
+def test_compare_extracts_material_and_reusability_from_link(client, monkeypatch):
+    from backend.engine import retailer
+    decathlon_html = (
+        '<script type="application/ld+json">'
+        '{"@type":"Product","name":"BPA Free Plastic Water Bottle with Handle - 0.75 Litre Green",'
+        '"description":"Simple and lightweight flask in polypropylene (0.75L).",'
+        '"offers":{"priceCurrency":"INR","price":99}}'
+        '</script>'
+    )
+    monkeypatch.setattr(retailer, "read_page", lambda url: (decathlon_html, url))
+    response = client.post("/api/compare", json={"items": [
+        {"url": "https://www.milton.in/products/aura-thermosteel-bottle"},
+        {"url": "https://www.decathlon.in/p/8331853/bpa-free-plastic-water-bottle-with-handle-0-75-litre-green"},
+    ]})
+    assert response.status_code == 200
+    data = response.get_json()
+    a, b = data["products"]
+    assert a["eco"]["total"] > b["eco"]["total"]
+    assert b["price_inr"] == 99.0
+    assert data["best_eco"] == a["id"]
+
+
+def test_long_link_and_manual_fallback(client, monkeypatch):
+    from backend.engine import retailer
+    url = "retailer.example/products/pen?utm_source=" + "a" * 16000
+    items = ["linc-pentonic-black-pen", {"url": url}]
+    monkeypatch.setattr(retailer, "read_page", lambda url: ("<h1>Disposable pen</h1>", url))
+    assert client.post("/api/compare", json={"items": items}).status_code == 200
+    monkeypatch.setattr(retailer, "read_page", lambda url: ("<title>Access denied</title>", url))
+    assert client.post("/api/compare", json={"items": items}).json["detail_index"] == 1
+    items[1]["facts"] = {"name": "Paper pen", "material_key": "paper"}
+    detail = client.post("/api/compare", json={"items": items}).json["products"][1]
+    assert detail["eco"]["components"][0]["basis"] == "user supplied"

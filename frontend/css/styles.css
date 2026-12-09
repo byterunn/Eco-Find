@@ -495,3 +495,15 @@ code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .86em; 
   border-radius: .5rem; padding: .8rem; background: white; color: inherit;
 }
 #comparison-details, #swap-answer { margin-top: 2rem; }
+.eeko-chat { max-width: 52rem; margin: 1.5rem 0 2rem; }
+.chat-log { max-height: 24rem; overflow: auto; }
+.chat-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.chat-log p { border-left: 3px solid #a8c7a3; padding-left: 1rem; margin: 1rem 0; }
+.chat-form { display: flex; gap: .75rem; align-items: end; }
+.chat-form label { flex: 1; min-width: 0; }
+.eeko-chat summary { cursor: pointer; font-weight: 600; }
+.ticket-form, .listing-facts { display: grid; gap: .7rem; margin: 1rem 0; }
+.ticket-form textarea { width: 100%; font: inherit; }
+.listing-facts { min-width: 0; padding: 1rem; border: 1px solid #acbda8; }
+.compare-links [data-slot] { min-width: 0; }
+@media(max-width: 650px) { .chat-form { display: grid; } }

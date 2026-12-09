@@ -63,6 +63,11 @@ CREATE TABLE IF NOT EXISTS accounts (
 CREATE TABLE IF NOT EXISTS account_sessions (
     digest TEXT PRIMARY KEY, account_id TEXT NOT NULL REFERENCES accounts(id), expires INTEGER NOT NULL
 );
+CREATE TABLE IF NOT EXISTS support_tickets (
+    reference TEXT PRIMARY KEY, user_id TEXT NOT NULL, issue TEXT NOT NULL,
+    status TEXT NOT NULL DEFAULT 'Open', reply TEXT NOT NULL DEFAULT '',
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
 CREATE TABLE IF NOT EXISTS saved_products (
     user_id TEXT NOT NULL,
     product_id TEXT NOT NULL REFERENCES products(id) ON DELETE CASCADE,

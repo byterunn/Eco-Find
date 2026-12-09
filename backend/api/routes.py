@@ -11,7 +11,7 @@ from flask import Blueprint, current_app, jsonify, request
 
 from ..engine.ecoscore import (MAX_POINTS, MATERIAL_SCORES, REUSE_SCORES, EOL_SCORES,
                                PACKAGING_SCORES, CERT_POINTS, compute_eco_score, shared_scores)
-from ..engine.retailer import resolve_link
+from ..engine.retailer import identity, parts_for, resolve_link
 from ..engine.query_parser import CATEGORIES, PRODUCT_TYPES
 from ..engine.recommender import Recommender, WEIGHTS
 
@@ -286,12 +286,12 @@ def product_swap(product_id: str):
     return jsonify(result)
 
 
-def external_detail(item):
+def external_detail(item, manual=False):
     name = item.get("name")
     category = item.get("category")
     if not isinstance(name, str) or not name.strip() or len(name) > 160:
         raise ValueError("Enter a product name of up to 160 characters")
-    if not isinstance(category, str) or category not in CATEGORIES:
+    if not isinstance(category, str) or (category not in CATEGORIES and not manual):
         raise ValueError("Select a catalogue category")
     attrs = {}
     for key, rules in (("material_key", MATERIAL_SCORES), ("reuse_class", REUSE_SCORES),
@@ -332,9 +332,23 @@ def compare():
     for index, item in enumerate(items):
         if isinstance(item, dict) and "url" in item:
             try:
-                product = resolve_link(item["url"], svc().rec)
+                url = parts_for(item["url"]).geturl()
             except ValueError as exc:
-                return err(str(exc))
+                return err(f"Product {index + 1}: {exc}")
+            try:
+                if "facts" in item:
+                    facts = item["facts"]
+                    if not isinstance(facts, dict):
+                        raise ValueError("Enter the product details")
+                    product = external_detail({**facts, "category": "other"}, manual=True)
+                    if not product["eco"]["evidence_coverage"]:
+                        raise ValueError("Enter at least one environmental attribute from the listing")
+                    product.update(id="link-" + hashlib.sha256(repr(identity(url)).encode()).hexdigest(),
+                                   category=None, purchase_url=url)
+                else:
+                    product = resolve_link(url, svc().rec)
+            except ValueError as exc:
+                return jsonify(error=str(exc), detail_index=index), 422
         elif isinstance(item, dict):
             try:
                 product = external_detail(item)
@@ -350,9 +364,9 @@ def compare():
         details.append(product)
     if len({p["id"] for p in details}) != len(details):
         return err("Choose distinct products")
-    if len({p["category"] for p in details}) != 1:
+    if len({p["category"] for p in details if p["category"]}) > 1:
         return err("Choose products from the same category")
-    if any(isinstance(i, dict) and "url" in i for i in items) and len({p.get("swap_group") for p in details}) != 1:
+    if any(isinstance(i, dict) and "url" in i for i in items) and len({p["swap_group"] for p in details if p.get("swap_group")}) > 1:
         return err("Choose two products that do the same job")
     totals, _ = shared_scores([p["eco"] for p in details])
     for product, total in zip(details, totals):
@@ -422,3 +436,14 @@ def learn():
 @api.errorhandler(404)
 def api_not_found(_):
     return err("Not found", 404)
+@api.post("/eeko")
+def eeko():
+    from ..engine.eeko import answer
+    body = request.get_json(silent=True)
+    if not isinstance(body, dict) or body.get("mode", "green") != "green":
+        return err("Choose a chat")
+    messages = body.get("messages")
+    if (not isinstance(messages, list) or not 1 <= len(messages) <= 8 or
+            any(not isinstance(m, str) or not m.strip() or len(m) > 1500 for m in messages)):
+        return err("Enter a question of up to 1500 characters")
+    return jsonify(reply=answer("green", messages, svc().rec))
